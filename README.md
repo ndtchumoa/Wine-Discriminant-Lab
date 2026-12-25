@@ -8,6 +8,8 @@ Dự án sử dụng **178 mẫu rượu vang** với **13 chỉ tiêu** để t
 
 Lớp 1 có trung vị proline cao nhất, đạt **1.095** so với **495** ở lớp 2. Trong khi đó, lớp 3 có cường độ màu cao nhất và hàm lượng flavonoid thấp nhất xét theo trung vị.
 
+*Mỗi điểm là một mẫu rượu. Vạch ngang màu đen biểu thị trung vị của từng lớp.*
+
 ![Phân phối flavonoid, proline và cường độ màu của ba giống nho](reports/cultivars.png)
 
 ## Chức năng

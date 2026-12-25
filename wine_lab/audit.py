@@ -68,32 +68,32 @@ def summarize(frame):
     return audit, table, flags
 
 
-def plot(frame, dest):
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
+CLASS_COLORS = ("#90364a", "#137575", "#ba642e")
+SCATTER_STYLE = {"alpha": .75, "s": 20}
+PANEL_SIZE = (11, 3.5)
 
-    fig, axes = plt.subplots(1, 3, figsize=(12, 4.3), facecolor="#faf8f4")
-    colors = ["#90364a", "#137575", "#ba642e"]
-    for ax, col, title in zip(axes, ["flavanoids", "proline", "color_intensity"],
-                              ["Flavonoid", "Proline", "Cường độ màu"]):
-        ax.set_facecolor("#faf8f4")
-        ax.set_axisbelow(True)
-        ax.grid(axis="y", color="#e7e1dc")
-        ax.spines[:].set_visible(False)
+
+def png_bytes(fig):
+    buffer = BytesIO()
+    fig.savefig(buffer, format="png", dpi=110, bbox_inches="tight")
+    return buffer.getvalue()
+
+
+def cultivar_figure(frame):
+    from matplotlib.figure import Figure
+
+    fig = Figure(figsize=PANEL_SIZE, layout="constrained")
+    panels = [("flavanoids", "Flavonoid"), ("proline", "Proline"),
+              ("color_intensity", "Cường độ màu")]
+    for ax, (col, title) in zip(fig.subplots(1, 3), panels):
         for i, group in frame.groupby("class"):
             y = group[col]
             jitter = np.random.default_rng(i).uniform(-.22, .22, len(y))
-            ax.scatter(i + jitter, y, color=colors[i-1], s=15, alpha=.58, linewidths=0)
-            ax.hlines(y.median(), i-.27, i+.27, color="#211e21", linewidth=2.4)
+            ax.scatter(i + jitter, y, color=CLASS_COLORS[i-1], **SCATTER_STYLE)
+            ax.hlines(y.median(), i-.27, i+.27, color="#211e21", linewidth=2)
         ax.set_xticks([1, 2, 3], ["Lớp 1", "Lớp 2", "Lớp 3"])
-        ax.set_title(title, weight="bold", pad=12)
-    fig.suptitle("Phân bố ba chỉ tiêu theo giống nho", fontsize=17, weight="bold")
-    fig.text(.5, .025, "Mỗi điểm là một mẫu rượu   •   Vạch ngang là trung vị   •   Nguồn UCI Wine",
-             ha="center", fontsize=10)
-    fig.tight_layout(rect=(0, .065, 1, .97), w_pad=2)
-    fig.savefig(dest, dpi=145)
-    plt.close(fig)
+        ax.set_title(title)
+    return fig
 
 
 def main():
@@ -111,7 +111,7 @@ def main():
     table.to_csv(out / "summary.csv", float_format="%.5f")
     frame.groupby("class")[FEATURES].median().to_csv(out / "medians.csv")
     predictors(frame).corr().to_csv(out / "correlation.csv", float_format="%.5f")
-    plot(frame, out / "cultivars.png")
+    (out / "cultivars.png").write_bytes(png_bytes(cultivar_figure(frame)))
     print(audit)
 
 
