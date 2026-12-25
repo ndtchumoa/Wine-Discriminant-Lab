@@ -88,9 +88,19 @@ def cultivar_figure(frame):
     for ax, (col, title) in zip(fig.subplots(1, 3), panels):
         for i, group in frame.groupby("class"):
             y = group[col]
-            jitter = np.random.default_rng(i).uniform(-.22, .22, len(y))
-            ax.scatter(i + jitter, y, color=CLASS_COLORS[i-1], **SCATTER_STYLE)
-            ax.hlines(y.median(), i-.27, i+.27, color="#211e21", linewidth=2)
+            color = CLASS_COLORS[i-1]
+            ax.boxplot(
+                y, positions=[i], widths=.58, whis=1.5, showfliers=False,
+                manage_ticks=False, patch_artist=True,
+                boxprops=dict(facecolor=color+"20", edgecolor=color, linewidth=1.4),
+                whiskerprops=dict(color=color), capprops=dict(color=color),
+                medianprops=dict(color="#181818", linewidth=2, zorder=4),
+            )
+            jitter = np.random.default_rng(i).uniform(-.21, .21, len(y))
+            ax.scatter(i + jitter, y, color=color, s=15, alpha=.58,
+                       linewidths=0, zorder=3)
+        ax.set_xlim(.5, 3.5)
+        ax.spines[["top", "right"]].set_visible(False)
         ax.set_xticks([1, 2, 3], ["Lớp 1", "Lớp 2", "Lớp 3"])
         ax.set_title(title)
     return fig
