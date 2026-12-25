@@ -1,20 +1,30 @@
-# Delivery roadmap
+# Lộ trình nghiên cứu và phát triển
 
-| Milestone | Deliverable | Acceptance check |
+Dự án gồm sáu giai đoạn. M1 đã hoàn thành. Giai đoạn tiếp theo tập trung vào khả năng phân biệt ba giống nho bằng các chỉ tiêu hóa lý và quang học.
+
+## Các giai đoạn và tiêu chí nghiệm thu
+
+| Giai đoạn | Kết quả cần có | Tiêu chí nghiệm thu |
 | --- | --- | --- |
-| M1 · Data (complete) | Python project, locked environment, UCI importer, data audit, pytest CI | Clean checkout reproduces the 178 × 13 feature matrix. ID leakage test passes. |
-| M2 · Discrimination | PCA and Fisher plots, NumPy LDA/QDA, APER and LOOCV notebook | Compare scores and predictions against library equivalents under matched conventions. |
-| M3 · Model comparison | Shared split manifest, out-of-fold predictions, metrics by class | Each model predicts each row once per repeat. No train/test overlap. |
-| M4 · Feature budget | Nested selection, stability plot and paired error table | Report fixed 5 vs 13 and adaptively chosen sizes separately, including missed targets. |
-| M5 · Decisions | Bayes loss simulator and probability checks | Uniform error costs reproduce maximum-posterior decisions. |
-| M6 · Release | Streamlit demo, reproducible report and limitations | Dashboard numbers match saved evaluation tables. Document data provenance and licensing before release. |
+| M1 · Chuẩn bị và kiểm tra dữ liệu | Môi trường Python cố định phiên bản thư viện, chương trình nhập dữ liệu UCI, báo cáo kiểm tra dữ liệu và bộ kiểm thử tự động bằng pytest. | Từ một bản sao mới của kho mã, tái tạo được ma trận gồm 178 mẫu và 13 chỉ tiêu. Kiểm thử xác nhận mã định danh không lọt vào tập biến dự báo. |
+| M2 · Phân tích phân biệt | Biểu đồ so sánh PCA và Fisher, mã tính LDA và QDA bằng NumPy, notebook đánh giá tỷ lệ sai trên tập huấn luyện (APER) và kiểm định chéo bỏ từng mẫu (LOOCV). | Đối chiếu điểm phân biệt và nhãn dự đoán với scikit-learn khi dùng cùng cách ước lượng hiệp phương sai và cùng xác suất tiên nghiệm. |
+| M3 · So sánh mô hình | Danh sách các lượt chia dữ liệu dùng chung, dự đoán ngoài mẫu và chỉ số đánh giá theo từng lớp. | Trong mỗi lần lặp, mỗi mô hình dự đoán từng mẫu đúng một lần ở tập kiểm tra. Tập huấn luyện và tập kiểm tra không có mẫu chung trong cùng lượt chia. |
+| M4 · Lựa chọn số chỉ tiêu | Quy trình chọn biến bằng kiểm định chéo lồng nhau, biểu đồ độ ổn định của các biến và bảng đối chiếu lỗi trên cùng mẫu. | Báo cáo riêng kết quả khi cố định 5 chỉ tiêu, dùng đủ 13 chỉ tiêu và chọn số chỉ tiêu từ dữ liệu huấn luyện. Ghi rõ các trường hợp không đạt mục tiêu chính xác 95%. |
+| M5 · Ra quyết định theo chi phí phân loại sai | Công cụ mô phỏng quyết định Bayes và các phép kiểm tra xác suất dự báo. | Khi mọi lỗi có cùng chi phí và dự đoán đúng có chi phí bằng 0, quy tắc tối thiểu hóa tổn thất kỳ vọng phải chọn lớp có xác suất hậu nghiệm lớn nhất. |
+| M6 · Công bố kết quả | Ứng dụng minh họa bằng Streamlit, báo cáo kèm hướng dẫn tái lập kết quả và phần trình bày giới hạn nghiên cứu. | Số liệu trên ứng dụng khớp với các bảng đánh giá đã lưu. Tài liệu ghi rõ nguồn dữ liệu và giấy phép sử dụng trước khi công bố. |
 
-## Planned layout
+## Cấu trúc thư mục dự kiến
 
-- wine_lab/ — ingestion, projections, estimators, selection, evaluation and costs
-- notebooks/ — numbered analyses using the shared library
-- tests/ — schema, numerical agreement, leakage and decision tests
-- reports/ — generated tables, figures and study narrative
-- app/ — overview, data explorer, discriminant space, model comparison, feature budget, prediction and cost simulator
+| Thư mục | Nội dung |
+| --- | --- |
+| `wine_lab/` | Mã dùng chung để đọc dữ liệu, chiếu dữ liệu lên các trục, ước lượng mô hình, chọn biến, đánh giá và tính chi phí phân loại sai. |
+| `notebooks/` | Các notebook đánh số theo trình tự phân tích, sử dụng các hàm trong `wine_lab/`. |
+| `tests/` | Kiểm thử cấu trúc dữ liệu, độ khớp của kết quả tính toán, nguy cơ rò rỉ dữ liệu và quy tắc ra quyết định. |
+| `reports/` | Bảng kết quả, biểu đồ và báo cáo nghiên cứu. |
+| `app/` | Các màn hình tổng quan, khám phá dữ liệu, trực quan hóa không gian phân biệt, so sánh mô hình, lựa chọn số chỉ tiêu, dự đoán và mô phỏng chi phí. |
 
-Use Python, NumPy, SciPy, pandas, scikit-learn, Plotly, Streamlit and pytest. Keep the app separate from model fitting. Record the data digest, package versions, seed and commit with each experiment.
+## Công cụ và cách tái lập kết quả
+
+Dự án dùng Python, NumPy, SciPy, pandas và scikit-learn để xử lý dữ liệu và xây dựng mô hình. Matplotlib và Plotly phục vụ trực quan hóa, Streamlit dùng để xây dựng ứng dụng, còn pytest dùng để kiểm thử tự động.
+
+Tách bước huấn luyện mô hình khỏi ứng dụng. Với mỗi thí nghiệm, lưu mã băm của dữ liệu, phiên bản các thư viện, giá trị khởi tạo bộ sinh số ngẫu nhiên và mã commit Git để có thể chạy lại trong cùng điều kiện.
