@@ -6,16 +6,9 @@ Với 178 mẫu UCI Wine, mô hình dùng tối đa 5 trong 13 chỉ tiêu có �
 
 Đơn vị phân tích là một mẫu rượu. Mỗi mẫu có nhãn danh nghĩa 1, 2 hoặc 3. Phạm vi kết luận giới hạn ở dữ liệu này. Số biến chỉ phản ánh số chỉ tiêu đầu vào. Muốn tính mức tiết kiệm tiền cần có bảng giá và quy trình xét nghiệm.
 
-## 2. Đối chiếu với bài tập MI4020
+## 2. Dữ liệu và phương án đối chứng
 
-Bản Phantichsolieu tại commit a331293 có notebook EDA, hai notebook Fisher và báo cáo thực nghiệm. Phần so sánh tổng hợp trong tệp 05 còn ở dạng đề mục. Dự án mới sẽ tạo bảng so sánh từ dự đoán của từng mẫu.
-
-| Nguồn | Mẫu và quy tắc | Kết quả tham khảo |
-| --- | --- | --- |
-| Báo cáo nhóm, phần 02, QDA | Loại 7 mẫu, còn 57 / 67 / 47 | APER sai 4/171, Lachenbruch sai 8/171 |
-| Thử nghiệm ban đầu, LDA | Giữ 178 mẫu, tiên nghiệm đều, chọn lại biến trong từng lượt LOOCV | 5 biến sai 5/178, 13 biến sai 2/178 |
-
-Không xếp hạng hai dòng vì khác tập mẫu và quy trình. Cờ ngoại lệ theo từng biến cũng khác với quyết định loại 7 quan sát. Nếu tái lập trên 171 mẫu, lưu riêng như một đối chiếu lịch sử và ghi rõ ảnh hưởng của việc lọc trước đánh giá.
+Sử dụng [UCI Wine](https://doi.org/10.24432/C5PC7J) với 178 mẫu và 13 chỉ tiêu. Giữ toàn bộ quan sát, kể cả các mẫu có giá trị nằm ngoài hàng rào IQR. So sánh hai phương án LDA trên cùng lượt chia dữ liệu để đo tác động của giới hạn năm chỉ tiêu. Mức 95% là mục tiêu cần kiểm chứng.
 
 ## 3. Thiết kế thực nghiệm
 

@@ -2,7 +2,7 @@
 
 Source: S. Aeberhard and M. Forina, [Wine](https://archive.ics.uci.edu/dataset/109/wine), UCI Machine Learning Repository, [DOI](https://doi.org/10.24432/C5PC7J), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The planned importer will fetch the original archive, record its SHA-256 digest and retrieval date, then parse the headerless wine.data in source order. Record column renaming and any subsequent transformations in a manifest.
+The unmodified wine.data snapshot was retrieved on 2026-12-25. The optional --refresh command checks its SHA-256 before replacing the local copy. See [audit.json](../reports/audit.json) for the original archive URL and expected file digest. The processed CSV adds column names and preserves row order. Outlier flags use linearly interpolated quartiles across all rows, independently for each feature. They are descriptive only.
 
 - 178 rows. First field is categorical class 1, 2 or 3 with counts 59, 71 and 48.
 - Ordered numeric inputs: alcohol, malic_acid, ash, alcalinity_of_ash, magnesium, total_phenols, flavanoids, nonflavanoid_phenols, proanthocyanins, color_intensity, hue, od280_od315, proline.
