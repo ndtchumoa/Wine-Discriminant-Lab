@@ -1,15 +1,15 @@
 # Lộ trình nghiên cứu và phát triển
 
-Dự án gồm sáu giai đoạn. M1 đã hoàn thành. Giai đoạn tiếp theo tập trung vào khả năng phân biệt ba giống nho bằng các chỉ tiêu hóa lý và quang học.
+Dự án gồm sáu giai đoạn. Đã hoàn thành M1 và M2. M3 sẽ so sánh các mô hình trên cùng các lượt chia dữ liệu phân tầng.
 
 ## Các giai đoạn và tiêu chí nghiệm thu
 
 | Giai đoạn | Kết quả cần có | Tiêu chí nghiệm thu |
 | --- | --- | --- |
-| M1 · Chuẩn bị và kiểm tra dữ liệu | Môi trường Python cố định phiên bản thư viện, chương trình nhập dữ liệu UCI, báo cáo kiểm tra dữ liệu và bộ kiểm thử tự động bằng pytest. | Từ một bản sao mới của kho mã, tái tạo được ma trận gồm 178 mẫu và 13 chỉ tiêu. Kiểm thử xác nhận mã định danh không lọt vào tập biến dự báo. |
-| M2 · Phân tích phân biệt | Biểu đồ so sánh PCA và Fisher, mã tính LDA và QDA bằng NumPy, notebook đánh giá tỷ lệ sai trên tập huấn luyện (APER) và kiểm định chéo bỏ từng mẫu (LOOCV). | Đối chiếu điểm phân biệt và nhãn dự đoán với scikit-learn khi dùng cùng cách ước lượng hiệp phương sai và cùng xác suất tiên nghiệm. |
-| M3 · So sánh mô hình | Danh sách các lượt chia dữ liệu dùng chung, dự đoán ngoài mẫu và chỉ số đánh giá theo từng lớp. | Trong mỗi lần lặp, mỗi mô hình dự đoán từng mẫu đúng một lần ở tập kiểm tra. Tập huấn luyện và tập kiểm tra không có mẫu chung trong cùng lượt chia. |
-| M4 · Lựa chọn số chỉ tiêu | Quy trình chọn biến bằng kiểm định chéo lồng nhau, biểu đồ độ ổn định của các biến và bảng đối chiếu lỗi trên cùng mẫu. | Báo cáo riêng kết quả khi cố định 5 chỉ tiêu, dùng đủ 13 chỉ tiêu và chọn số chỉ tiêu từ dữ liệu huấn luyện. Ghi rõ các trường hợp không đạt mục tiêu chính xác 95%. |
+| M1 · Chuẩn bị và kiểm tra dữ liệu | Môi trường Python cố định phiên bản thư viện, chương trình nhập dữ liệu UCI, báo cáo kiểm tra dữ liệu và bộ kiểm thử tự động bằng pytest. | Từ một bản sao mới của kho mã, tái tạo được ma trận gồm 178 quan sát và 13 chỉ tiêu. Kiểm thử xác nhận mã định danh không lọt vào tập biến dự báo. |
+| M2 · Phân tích phân biệt | Kiểm định Box's M, PCA, Fisher khi chọn LDA, mã tính mô hình được chọn bằng NumPy, notebook đánh giá tỷ lệ sai trên tập huấn luyện (APER) và kiểm định chéo bỏ từng quan sát (LOOCV). | Đối chiếu điểm phân biệt và nhãn dự đoán với scikit-learn khi dùng cùng cách ước lượng hiệp phương sai và cùng xác suất tiên nghiệm. |
+| M3 · So sánh mô hình | Danh sách các lượt chia dữ liệu dùng chung, dự đoán ngoài mẫu và chỉ số đánh giá theo từng lớp. | Trong mỗi lần lặp, mỗi mô hình dự đoán từng quan sát đúng một lần ở tập kiểm tra. Tập huấn luyện và tập kiểm tra không có quan sát chung trong cùng lượt chia. |
+| M4 · Lựa chọn số chỉ tiêu | Quy trình chọn biến bằng kiểm định chéo lồng nhau, biểu đồ độ ổn định của các biến và bảng đối chiếu lỗi trên cùng tập quan sát. | Báo cáo riêng kết quả khi cố định 5 chỉ tiêu, dùng đủ 13 chỉ tiêu và chọn số chỉ tiêu từ dữ liệu huấn luyện. Ghi rõ các trường hợp không đạt mục tiêu chính xác 95%. |
 | M5 · Ra quyết định theo chi phí phân loại sai | Công cụ mô phỏng quyết định Bayes và các phép kiểm tra xác suất dự báo. | Khi mọi lỗi có cùng chi phí và dự đoán đúng có chi phí bằng 0, quy tắc tối thiểu hóa tổn thất kỳ vọng phải chọn lớp có xác suất hậu nghiệm lớn nhất. |
 | M6 · Công bố kết quả | Ứng dụng minh họa bằng Streamlit, báo cáo kèm hướng dẫn tái lập kết quả và phần trình bày giới hạn nghiên cứu. | Số liệu trên ứng dụng khớp với các bảng đánh giá đã lưu. Tài liệu ghi rõ nguồn dữ liệu và giấy phép sử dụng trước khi công bố. |
 

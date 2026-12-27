@@ -2,18 +2,28 @@
 
 [01 · Phân tích khám phá dữ liệu rượu vang](01_data_exploration.ipynb) đọc trực tiếp [dữ liệu UCI Wine](../data/README.md). Có thể xem bảng và hình đã lưu trên GitHub hoặc chạy lại từ đầu.
 
+[02 · Phân tích phân biệt và phân loại giống nho](02_discriminant_analysis.ipynb) khảo sát giả định, chọn phương pháp bằng Box's M và ước lượng sai số phân loại. Hai notebook có thể chạy độc lập.
+
 ## Chuẩn bị môi trường
 
 Chạy từ thư mục gốc của repo.
 
 ```powershell
 uv sync --locked --python 3.12
-uv run jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_exploration.ipynb
+uv run jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb
 ```
 
 Trong VS Code, chọn kernel Python trong `.venv` rồi chọn **Run All**.
 
-## Nội dung
+## Notebook 02 · Phân tích phân biệt
+
+1. Đọc đồ thị Q–Q của khoảng cách Mahalanobis và kiểm tra ma trận hiệp phương sai.
+2. Kiểm định Box's M ở mức 5%. Chọn QDA nếu bác bỏ H₀, chọn LDA và minh họa Fisher nếu chưa đủ cơ sở bác bỏ H₀.
+3. Tính điểm của mô hình đã chọn cho quan sát thứ 82, đối chiếu với scikit-learn.
+4. So sánh APER với LOOCV, đọc ma trận nhầm lẫn và xác định từng quan sát bị phân loại sai.
+5. Diễn giải kết quả và giới hạn của phép so sánh.
+
+## Notebook 01 · Phân tích khám phá
 
 1. Kiểm tra kiểu dữ liệu, giá trị thiếu và dòng trùng.
 2. Xem tỷ lệ từng lớp và kiểm tra thứ tự dòng.
