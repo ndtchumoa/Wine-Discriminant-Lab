@@ -80,6 +80,12 @@ Ba là số chỉ tiêu ít nhất đạt mục tiêu trên mẫu này. [Ba tổ
 
 Trong [phân tích bổ sung](reports/04_feature_selection/README.md), mỗi lượt chọn lại biến trên tập huấn luyện theo tiêu chuẩn Fisher. Ba biến đầu luôn là flavonoid, cường độ màu và proline. Phương án này đạt 171/178 (96,07%). Khi chọn thêm hai biến, kết quả giảm còn 169/178 (94,94%).
 
+### Quyết định theo chi phí phân loại sai
+
+Khi các lỗi có cùng chi phí, quy tắc Bayes và quy tắc chọn lớp có xác suất hậu nghiệm lớn nhất cho cùng nhãn ở cả 178 quan sát của mỗi phương án.
+
+Giả sử nhầm lớp 2 thành lớp 1 tốn 5 đơn vị, các lỗi khác tốn 1 đơn vị và dự đoán đúng có chi phí 0. Với ba chỉ tiêu chọn từng bước, quy tắc Bayes sửa được hai lỗi có chi phí cao và phát sinh bốn lỗi có chi phí thấp. Số lỗi tăng từ 7 lên 9, còn ECM giảm từ 0,111186 xuống 0,086836. Với 13 chỉ tiêu, ECM tăng từ 0,023474 lên 0,029124. [Báo cáo chi phí](reports/05_bayes_decision/README.md) trình bày cả trường hợp đảo chiều nhầm lẫn.
+
 ## Chạy trên máy
 
 Cài [uv](https://docs.astral.sh/uv/) và chạy các lệnh sau tại thư mục gốc của repo.
@@ -90,6 +96,7 @@ uv run python -m wine_lab.audit
 uv run python -m wine_lab.discriminant
 uv run python -m wine_lab.comparison
 uv run python -m wine_lab.selection
+uv run python -m wine_lab.bayes
 uv run python -m pytest -q
 ```
 
@@ -104,6 +111,7 @@ Mỗi lệnh phân tích tạo lại bảng và biểu đồ trong [thư mục b
 | Phân tích phân biệt | [Notebook 02](notebooks/02_discriminant_analysis.ipynb) · [Mã nguồn](wine_lab/discriminant.py) · [Kiểm thử](tests/test_discriminant.py) · [Đồ thị Q–Q](reports/02_discriminant_analysis/mahalanobis.png) |
 | So sánh mô hình | [Notebook 03](notebooks/03_model_comparison.ipynb) · [Mã nguồn](wine_lab/comparison.py) · [Kiểm thử](tests/test_comparison.py) · [Kết quả](reports/03_model_comparison/summary.csv) |
 | Lựa chọn chỉ tiêu | [Notebook 04](notebooks/04_feature_selection.ipynb) · [Mã nguồn](wine_lab/selection.py) · [Kiểm thử](tests/test_selection.py) · [Kết quả](reports/04_feature_selection/exhaustive/subsets.csv) |
+| Quyết định Bayes | [Notebook 05](notebooks/05_bayes_decision.ipynb) · [Mã nguồn](wine_lab/bayes.py) · [Kiểm thử](tests/test_bayes.py) · [Kết quả](reports/05_bayes_decision/summary.csv) |
 | Kiểm tra dữ liệu | [Mã nguồn](wine_lab/audit.py) · [Kiểm thử](tests/test_audit.py) · [Kết quả](reports/01_data_exploration/audit.json) |
 
 ## Nguồn dữ liệu và giấy phép

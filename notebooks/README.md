@@ -8,7 +8,9 @@
 
 [04 · Lựa chọn chỉ tiêu phân loại giống nho](04_feature_selection.ipynb) so sánh các phương án rút gọn với phương án đủ 13 chỉ tiêu bằng phương pháp Lachenbruch.
 
-Cả bốn notebook chạy độc lập từ dữ liệu gốc.
+[05 · Quyết định Bayes](05_bayes_decision.ipynb) khảo sát tác động của chi phí phân loại sai với 13 và 3 chỉ tiêu.
+
+Cả năm notebook chạy độc lập từ dữ liệu gốc.
 
 ## Chuẩn bị môi trường
 
@@ -16,10 +18,17 @@ Chạy từ thư mục gốc của repo.
 
 ```powershell
 uv sync --locked --python 3.12
-uv run jupyter nbconvert --execute --ExecutePreprocessor.timeout=300 --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb notebooks/03_model_comparison.ipynb notebooks/04_feature_selection.ipynb
+uv run jupyter nbconvert --execute --ExecutePreprocessor.timeout=300 --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb notebooks/03_model_comparison.ipynb notebooks/04_feature_selection.ipynb notebooks/05_bayes_decision.ipynb
 ```
 
 Trong VS Code, chọn kernel Python trong `.venv` rồi chọn **Run All**.
+
+## Notebook 05 · Quyết định Bayes
+
+1. Ước lượng xác suất hậu nghiệm và kiểm tra quy tắc chi phí đồng đều.
+2. So sánh hai chiều nhầm lẫn giữa lớp 1 và lớp 2.
+3. Đọc ma trận nhầm lẫn, tỷ lệ sai theo lớp và ECM.
+4. Thay đổi ma trận chi phí và xem các quyết định mới.
 
 ## Notebook 04 · Lựa chọn chỉ tiêu
 

@@ -1,6 +1,6 @@
 # Lộ trình nghiên cứu và phát triển
 
-Dự án gồm sáu giai đoạn. M1–M4 đã có kết quả thực nghiệm. [Kết quả M4](../reports/04_feature_selection/README.md) là cơ sở để khảo sát các mức chi phí phân loại sai trong M5.
+Dự án gồm sáu giai đoạn. M1–M5 đã có kết quả thực nghiệm. [Báo cáo M5](../reports/05_bayes_decision/README.md) so sánh quyết định phân loại khi thay đổi chi phí từng loại sai.
 
 ## Các giai đoạn và tiêu chí nghiệm thu
 
@@ -20,7 +20,7 @@ Dự án gồm sáu giai đoạn. M1–M4 đã có kết quả thực nghiệm. 
 | `wine_lab/` | Mã dùng chung để đọc dữ liệu, chiếu dữ liệu lên các trục, ước lượng mô hình, chọn biến, đánh giá và tính chi phí phân loại sai. |
 | `notebooks/` | Các notebook đánh số theo trình tự phân tích, sử dụng các hàm trong `wine_lab/`. |
 | `tests/` | Kiểm thử cấu trúc dữ liệu, độ khớp của kết quả tính toán, nguy cơ rò rỉ dữ liệu và quy tắc ra quyết định. |
-| [`reports/`](../reports/README.md) | Bảng và biểu đồ theo thứ tự bốn notebook. Phần 04 tách khảo sát tổ hợp và lựa chọn từng bước. |
+| [`reports/`](../reports/README.md) | Bảng và biểu đồ theo thứ tự năm notebook. Phần 04 tách khảo sát tổ hợp và lựa chọn từng bước. |
 | `app/` | Các màn hình tổng quan, khám phá dữ liệu, trực quan hóa không gian phân biệt, so sánh mô hình, lựa chọn số chỉ tiêu, dự đoán và mô phỏng chi phí. |
 
 ## Công cụ và cách tái lập kết quả

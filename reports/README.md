@@ -8,6 +8,7 @@
 | [02 · Phân tích phân biệt](02_discriminant_analysis/README.md) | Có thể dùng chung ma trận hiệp phương sai cho ba lớp không? | [Kiểm định Box’s M](02_discriminant_analysis/box_m.csv) · [Dự đoán](02_discriminant_analysis/predictions.csv) |
 | [03 · So sánh mô hình](03_model_comparison/README.md) | LDA và QDA phân loại sai ở những lớp nào? | [Bảng tổng hợp](03_model_comparison/summary.csv) · [Ma trận nhầm lẫn](03_model_comparison/confusion.png) |
 | [04 · Lựa chọn chỉ tiêu](04_feature_selection/README.md) | Cần ít nhất bao nhiêu chỉ tiêu để đạt 95% trên mẫu này? | [Các tổ hợp ít lỗi nhất](04_feature_selection/exhaustive/best.csv) · [Kết quả chọn từng bước](04_feature_selection/stepwise/summary.csv) |
+| [05 · Quyết định Bayes](05_bayes_decision/README.md) | Chi phí từng loại sai ảnh hưởng thế nào đến quyết định phân loại? | [Bảng tổng hợp](05_bayes_decision/summary.csv) · [Biểu đồ ECM](05_bayes_decision/ecm.png) |
 
 ## Cách đọc kết quả
 

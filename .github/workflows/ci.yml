@@ -14,4 +14,5 @@ jobs:
       - run: uv run --locked python -m wine_lab.discriminant
       - run: uv run --locked python -m wine_lab.comparison
       - run: uv run --locked python -m wine_lab.selection
+      - run: uv run --locked python -m wine_lab.bayes
       - run: uv run --locked jupyter nbconvert --execute --ExecutePreprocessor.timeout=300 --to notebook --output-dir=/tmp notebooks/*.ipynb

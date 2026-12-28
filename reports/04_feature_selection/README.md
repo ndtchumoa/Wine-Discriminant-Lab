@@ -1,6 +1,6 @@
 # 04 · Lựa chọn chỉ tiêu phân loại giống nho
 
-[Mục lục](../README.md) · [Trang chính](../../README.md)
+[Mục lục](../README.md) · [Tiếp theo · Quyết định Bayes](../05_bayes_decision/README.md)
 
 [Notebook 04](../../notebooks/04_feature_selection.ipynb) và lệnh `uv run --locked python -m wine_lab.selection` dùng [dữ liệu UCI Wine](../../data/README.md) và cùng quy tắc đánh giá với [M3](../03_model_comparison/README.md).
 
