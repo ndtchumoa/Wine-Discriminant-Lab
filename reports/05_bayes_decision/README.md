@@ -1,6 +1,6 @@
 # 05 · Quyết định Bayes và chi phí phân loại sai
 
-[Mục lục](../README.md) · [Notebook 05](../../notebooks/05_bayes_decision.ipynb) · [Mã nguồn](../../wine_lab/bayes.py)
+[Mục lục](../README.md) · [Báo cáo tổng hợp](../06_publication/README.md) · [Notebook 05](../../notebooks/05_bayes_decision.ipynb) · [Mã nguồn](../../wine_lab/bayes.py)
 
 Với 178 quan sát, mỗi lượt ước lượng xác suất hậu nghiệm trên cơ sở 177 quan sát huấn luyện. Hai phương án dùng đủ 13 chỉ tiêu hoặc chọn lại ba chỉ tiêu từng bước theo Fisher. Ba lớp có xác suất tiên nghiệm bằng nhau.
 

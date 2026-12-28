@@ -2,7 +2,7 @@
 
 **Phân biệt ba giống nho từ các chỉ tiêu hóa học của rượu vang**
 
-[Kết quả](#kết-quả-phân-tích) · [Báo cáo](reports/README.md) · [Chạy trên máy](#chạy-trên-máy) · [Notebook phân tích](notebooks/README.md) · [Đề cương](docs/research-plan.md) · [Dữ liệu](data/README.md)
+[Kết quả](#kết-quả-phân-tích) · [Ứng dụng](#ứng-dụng-streamlit) · [Báo cáo tổng hợp](reports/06_publication/README.md) · [Bảng kết quả](reports/README.md) · [Chạy trên máy](#chạy-trên-máy) · [Notebook phân tích](notebooks/README.md) · [Đề cương](docs/research-plan.md) · [Dữ liệu](data/README.md)
 
 Mẫu nghiên cứu gồm **178 quan sát** với **13 chỉ tiêu**. Dự án sử dụng dữ liệu này để tìm hiểu liệu có thể nhận diện ba giống nho với độ chính xác 95% khi chỉ đo tối đa 5 chỉ tiêu. Với đủ 13 chỉ tiêu, kiểm định Box's M dẫn đến lựa chọn QDA. Mô hình phân loại đúng **177/178 quan sát** khi kiểm định chéo bỏ từng quan sát (LOOCV). Trong 2.379 tổ hợp được khảo sát, **hàm lượng cồn, flavonoid và sắc độ** là bộ ba có ít lỗi nhất, phân loại đúng **174/178 quan sát (97,75%)**.
 
@@ -86,6 +86,19 @@ Khi các lỗi có cùng chi phí, quy tắc Bayes và quy tắc chọn lớp c�
 
 Giả sử nhầm lớp 2 thành lớp 1 tốn 5 đơn vị, các lỗi khác tốn 1 đơn vị và dự đoán đúng có chi phí 0. Với ba chỉ tiêu chọn từng bước, quy tắc Bayes sửa được hai lỗi có chi phí cao và phát sinh bốn lỗi có chi phí thấp. Số lỗi tăng từ 7 lên 9, còn ECM giảm từ 0,111186 xuống 0,086836. Với 13 chỉ tiêu, ECM tăng từ 0,023474 lên 0,029124. [Báo cáo chi phí](reports/05_bayes_decision/README.md) trình bày cả trường hợp đảo chiều nhầm lẫn.
 
+## Ứng dụng Streamlit
+
+Từ thư mục gốc, chạy hai lệnh sau để mở [ứng dụng trên máy](http://127.0.0.1:8501). Dự án đã lưu các bảng và tham số cần thiết.
+
+```bash
+uv sync --locked --python 3.12
+uv run --locked streamlit run app/main.py --server.address 127.0.0.1
+```
+
+Trong **Tổng quan**, chọn số thứ tự để xem dự đoán khi quan sát được giữ lại. Các màn hình khám phá dữ liệu, phép chiếu, so sánh mô hình và lựa chọn chỉ tiêu cho phép tra cứu kết quả từ 178 quan sát. Trong **Dự đoán**, nhập ba hoặc 13 chỉ tiêu cho một quan sát mới. Trong **Chi phí phân loại**, chọn kịch bản hoặc điều chỉnh sáu mức chi phí để xem những quyết định thay đổi.
+
+Bộ ba dùng khi dự đoán mới gồm flavonoid, cường độ màu và proline, được chọn từng bước. Bộ ba ít lỗi nhất khi khảo sát toàn bộ tổ hợp gồm hàm lượng cồn, flavonoid và sắc độ.
+
 ## Chạy trên máy
 
 Cài [uv](https://docs.astral.sh/uv/) và chạy các lệnh sau tại thư mục gốc của repo.
@@ -97,6 +110,7 @@ uv run python -m wine_lab.discriminant
 uv run python -m wine_lab.comparison
 uv run python -m wine_lab.selection
 uv run python -m wine_lab.bayes
+uv run python -m wine_lab.publication
 uv run python -m pytest -q
 ```
 
@@ -112,8 +126,11 @@ Mỗi lệnh phân tích tạo lại bảng và biểu đồ trong [thư mục b
 | So sánh mô hình | [Notebook 03](notebooks/03_model_comparison.ipynb) · [Mã nguồn](wine_lab/comparison.py) · [Kiểm thử](tests/test_comparison.py) · [Kết quả](reports/03_model_comparison/summary.csv) |
 | Lựa chọn chỉ tiêu | [Notebook 04](notebooks/04_feature_selection.ipynb) · [Mã nguồn](wine_lab/selection.py) · [Kiểm thử](tests/test_selection.py) · [Kết quả](reports/04_feature_selection/exhaustive/subsets.csv) |
 | Quyết định Bayes | [Notebook 05](notebooks/05_bayes_decision.ipynb) · [Mã nguồn](wine_lab/bayes.py) · [Kiểm thử](tests/test_bayes.py) · [Kết quả](reports/05_bayes_decision/summary.csv) |
+| Ứng dụng và tổng kết | [Streamlit](app/main.py) · [Tham số](wine_lab/publication.py) · [Kiểm thử](tests/test_publication.py) · [Báo cáo](reports/06_publication/README.md) |
 | Kiểm tra dữ liệu | [Mã nguồn](wine_lab/audit.py) · [Kiểm thử](tests/test_audit.py) · [Kết quả](reports/01_data_exploration/audit.json) |
 
 ## Nguồn dữ liệu và giấy phép
+
+Giao diện sử dụng [Figtree](https://github.com/erikdkennedy/figtree) theo [SIL Open Font License 1.1](app/OFL.txt).
 
 S. Aeberhard và M. Forina, [Wine](https://doi.org/10.24432/C5PC7J), UCI Machine Learning Repository. Dữ liệu được phân phối theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

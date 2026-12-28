@@ -1,0 +1,16 @@
+{
+  "base_commit": "1c6023c040e36c4cc4706660cc32740154e2018b",
+  "python": "3.12.13",
+  "batch_seed": 42,
+  "sha256": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659",
+  "lock_sha256": "0f96a0e480e94c3113f80278bb56ea697cea0c5cd884b8f0d7ee7a1ae3708033",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "streamlit": "1.69.0",
+    "plotly": "6.9.0"
+  }
+}

@@ -1,0 +1,22 @@
+.stApp, .stApp :is(h1,h2,h3,p,label,button,[data-testid="stMetricValue"]) {font-family:Figtree,"Segoe UI",sans-serif}
+[data-testid="stMainBlockContainer"] {max-width:1320px;padding-top:3.9rem;padding-bottom:4rem}
+.stApp h1 {font-size:clamp(1.9rem,3vw,2.65rem);font-weight:650;line-height:1.15}
+.stApp h3 {font-size:1.22rem;font-weight:650}
+[data-testid="stSidebar"] {background:#eff6f1}
+[data-testid="stSidebar"] h3 {font-size:1.38rem;padding-bottom:1.5rem;color:#073b3a}
+.st-key-navigation button {padding:10px 14px;min-height:46px;border-radius:9px}
+.st-key-navigation button>div, .st-key-navigation button>div>span {width:100%;justify-content:flex-start!important;text-align:left;gap:12px}
+.st-key-navigation button p {font-size:1rem!important;font-weight:500}
+.st-key-navigation button:hover {box-shadow:inset 0 0 0 1px #0b6e4f}
+.st-key-navigation button:focus-visible {outline:3px solid #6bbf59;outline-offset:1px}
+.st-key-impact {background:#e5f5e9;border-left:4px solid #0b6e4f;padding:1rem;border-radius:6px}
+.st-key-highlights {background:#073b3a;border-radius:14px;padding:1.15rem 1.6rem;color:white;margin:.4rem 0 1.15rem}
+.st-key-highlights [data-testid="stMetricLabel"] p {color:#cbe8d6;font-size:.95rem}
+.st-key-highlights [data-testid="stMetricValue"] {color:white;font-weight:560;font-size:clamp(1.6rem,2.5vw,2.2rem)}
+.st-key-inspect {background:#f0f6f2;border-radius:14px;padding:1.15rem}
+.st-key-inspect h3 {padding-top:0}
+@media(max-width:760px){
+[data-testid="stMainBlockContainer"] {padding:4rem 1rem 2rem}
+.st-key-highlights [data-testid="stColumn"] {width:46%!important;flex:1 1 44%!important;min-width:42%!important}
+.st-key-highlights {padding:1rem}
+}

@@ -9,6 +9,8 @@ dependencies = [
     "scikit-learn>=1.10,<1.11",
     "scipy>=1.14,<2",
     "threadpoolctl>=3.5,<4",
+    "streamlit>=1.50,<2",
+    "plotly>=6,<7",
 ]
 
 [dependency-groups]

@@ -10,6 +10,10 @@
 | [04 · Lựa chọn chỉ tiêu](04_feature_selection/README.md) | Cần ít nhất bao nhiêu chỉ tiêu để đạt 95% trên mẫu này? | [Các tổ hợp ít lỗi nhất](04_feature_selection/exhaustive/best.csv) · [Kết quả chọn từng bước](04_feature_selection/stepwise/summary.csv) |
 | [05 · Quyết định Bayes](05_bayes_decision/README.md) | Chi phí từng loại sai ảnh hưởng thế nào đến quyết định phân loại? | [Bảng tổng hợp](05_bayes_decision/summary.csv) · [Biểu đồ ECM](05_bayes_decision/ecm.png) |
 
+## Tổng kết
+
+[06 · Báo cáo tổng hợp](06_publication/README.md) trình bày kết quả, giới hạn nghiên cứu và cách tái lập. Xem [tham số ứng dụng](06_publication/parameters.json) và [môi trường tính toán](06_publication/environment.json).
+
 ## Cách đọc kết quả
 
 Trong các bảng dự đoán, `row` là số thứ tự của quan sát trong dữ liệu gốc, bắt đầu từ 1. Các ma trận nhầm lẫn có hàng là lớp thực tế và cột là lớp dự đoán. Các tỷ lệ trong CSV được ghi dưới dạng số thập phân.

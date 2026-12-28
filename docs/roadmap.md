@@ -1,6 +1,6 @@
 # Lộ trình nghiên cứu và phát triển
 
-Dự án gồm sáu giai đoạn. M1–M5 đã có kết quả thực nghiệm. [Báo cáo M5](../reports/05_bayes_decision/README.md) so sánh quyết định phân loại khi thay đổi chi phí từng loại sai.
+Dự án gồm sáu giai đoạn. M1–M5 đã có kết quả thực nghiệm. M6 có [ứng dụng chạy cục bộ](../app/main.py) và [báo cáo tổng hợp](../reports/06_publication/README.md) để duyệt trước khi công bố. [Báo cáo M5](../reports/05_bayes_decision/README.md) so sánh quyết định phân loại khi thay đổi chi phí từng loại sai.
 
 ## Các giai đoạn và tiêu chí nghiệm thu
 
@@ -13,7 +13,7 @@ Dự án gồm sáu giai đoạn. M1–M5 đã có kết quả thực nghiệm. 
 | M5 · Ra quyết định theo chi phí phân loại sai | Công cụ mô phỏng quyết định Bayes và các phép kiểm tra xác suất dự báo. | Khi mọi lỗi có cùng chi phí và dự đoán đúng có chi phí bằng 0, quy tắc tối thiểu hóa tổn thất kỳ vọng phải chọn lớp có xác suất hậu nghiệm lớn nhất. |
 | M6 · Công bố kết quả | Ứng dụng minh họa bằng Streamlit, báo cáo kèm hướng dẫn tái lập kết quả và phần trình bày giới hạn nghiên cứu. | Số liệu trên ứng dụng khớp với các bảng đánh giá đã lưu. Tài liệu ghi rõ nguồn dữ liệu và giấy phép sử dụng trước khi công bố. |
 
-## Cấu trúc thư mục dự kiến
+## Cấu trúc thư mục
 
 | Thư mục | Nội dung |
 | --- | --- |
