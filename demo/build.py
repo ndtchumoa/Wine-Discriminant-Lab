@@ -11,7 +11,7 @@ from wine_lab.audit import DIGEST, FEATURES, ROOT, load
 from wine_lab.publication import OUT
 
 HERE = Path(__file__).resolve().parent
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 
 def rows(name):
@@ -38,7 +38,9 @@ def dataset():
             raise ValueError("Unexpected prediction order")
         probs[k] = [[float(r[f"p{i}"]) for i in (1, 2, 3)] for r in sample]
     subsets = rows("04_feature_selection/exhaustive/subsets.csv")
-    return dict(version=VERSION, data=data.values.tolist(), features=FEATURES,
+    z = (data[FEATURES] - data[FEATURES].mean()) / data[FEATURES].std()
+    weights = np.linalg.lstsq(z, np.asarray(params["Fisher"]), rcond=None)[0]
+    return dict(weights=weights.tolist(), version=VERSION, data=data.values.tolist(), features=FEATURES,
                 median=data[FEATURES].median().tolist(), models=models,
                 PCA=params["PCA"], Fisher=params["Fisher"], probs=probs,
                 predictions=rows("03_model_comparison/predictions.csv"),
@@ -50,7 +52,7 @@ def main():
     root = ROOT/"dist"
     web = root/"pages"
     web.mkdir(exist_ok=True, parents=True)
-    assets = ["index.html", "style.css", "main.js"]
+    assets = ["index.html", "style.css", "main.js", "engine.js", "lab.js"]
     for file in assets:
         shutil.copyfile(HERE/file, web/file)
     for file in ("font.css", "OFL.txt"):

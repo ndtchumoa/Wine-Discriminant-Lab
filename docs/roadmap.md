@@ -21,10 +21,10 @@ Dự án gồm sáu giai đoạn. M1–M5 đã có kết quả thực nghiệm. 
 | `notebooks/` | Các notebook đánh số theo trình tự phân tích, sử dụng các hàm trong `wine_lab/`. |
 | `tests/` | Kiểm thử cấu trúc dữ liệu, độ khớp của kết quả tính toán, nguy cơ rò rỉ dữ liệu và quy tắc ra quyết định. |
 | [`reports/`](../reports/README.md) | Bảng và biểu đồ theo thứ tự năm notebook. Phần 04 tách khảo sát tổ hợp và lựa chọn từng bước. |
-| `demo/` | Các màn hình tổng quan, khám phá dữ liệu, trực quan hóa không gian phân biệt, so sánh mô hình, lựa chọn số chỉ tiêu, dự đoán và mô phỏng chi phí. |
+| [Ứng dụng](../demo/README.md) | Phân tích Wine, minh họa ranh giới LDA/QDA, mô phỏng Lachenbruch, nhập CSV, trình chiếu và xuất báo cáo. |
 
 ## Công cụ và cách tái lập kết quả
 
 Dự án dùng Python, NumPy, SciPy, pandas và scikit-learn để xử lý dữ liệu và xây dựng mô hình. Matplotlib tạo hình trong báo cáo. Bản web dùng HTML, CSS và JavaScript. Pytest và Node.js kiểm tra kết quả giữa Python và trình duyệt.
 
-Tách bước huấn luyện mô hình khỏi ứng dụng. Với mỗi thí nghiệm, lưu mã băm của dữ liệu, phiên bản các thư viện, giá trị khởi tạo bộ sinh số ngẫu nhiên và mã commit Git để có thể chạy lại trong cùng điều kiện.
+Các báo cáo Wine được tạo bằng Python. Trình duyệt tính lại mô hình cho ranh giới hai biến, mô phỏng Lachenbruch và dữ liệu CSV tự nhập. Kiểm thử đối chiếu dự đoán của cả hai mô hình trên từng quan sát Wine.

@@ -51,3 +51,35 @@ console.log(JSON.stringify(cases));
                     actual = score["base" if ref["rule"] == "map" else "choice"]
                     assert actual["errors"] == int(ref["errors"])
                     assert actual["ecm"] == pytest.approx(float(ref["ecm"]))
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="Node.js required for JS parity test")
+def test_browser_lachenbruch_and_import():
+    payload = dataset()
+    script = (ROOT / "demo/engine.js").read_text(encoding="utf8") + r"""
+const assert = require("node:assert/strict");
+const data = JSON.parse(require("fs").readFileSync(0, "utf8"));
+const set = evaluateSet(data.map(r=>r.slice(1)), data.map(r=>r[0]-1), [1,2,3], [], "Wine");
+const file = parseCSV('\ufeffclass;x;y\r\n"A;1";0,5;0\n"A;1";1;1\n"A;1";0;1\n"A;1";1;0\nB;3;3\nB;4;4\nB;3;4\nB;4;3', ";");
+const ds = importedSet(file, 0, [1,2], "test.csv");
+assert.deepEqual(ds.labels, ["A;1","B"]);
+assert.equal(ds.x[0][0], 0.5);
+assert.ok(ds.runs.QDA.every(r=>!r.wrong));
+assert.throws(()=>parseCSV("class,x,x\nA,1,2", ","));
+assert.throws(()=>importedSet(file, 0, [1,1], "test.csv"), /suy biến/);
+file.rows[0][1]="";
+assert.throws(()=>importedSet(file, 0, [1,2], "test.csv"), /quan sát 1/);
+console.log(JSON.stringify(set.runs));
+"""
+    result = subprocess.run(["node", "-e", script], input=json.dumps(payload["data"]),
+                            capture_output=True, encoding="utf8", check=True)
+    runs = json.loads(result.stdout)
+    for method in ("lda", "qda"):
+        assert [r["guess"] + 1 for r in runs[method.upper()]] == [
+            int(row[method]) for row in payload["predictions"]
+        ]
+    np.testing.assert_allclose([r["p"] for r in runs["QDA"]], payload["probs"]["13"],
+                               rtol=1e-9, atol=1e-10)
+    x = np.array(payload["data"])[:, 1:]
+    z = (x - x.mean(axis=0)) / x.std(axis=0, ddof=1)
+    np.testing.assert_allclose(z @ payload["weights"], payload["Fisher"], atol=1e-9)

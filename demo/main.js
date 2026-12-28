@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const names = ["Hàm lượng cồn","Axit malic","Tro","Độ kiềm của tro","Magie","Tổng phenol","Flavonoid","Phenol ngoài nhóm flavonoid","Proanthocyanin","Cường độ màu","Sắc độ","OD280/OD315","Proline"];
 const fmt = (v,n=2) => v.toFixed(n).replace(/^-0(?=\.0+$|$)/,"0").replace(".",",");
 const pct = v => fmt(100*v)+"%";
-const pages = ["Tổng quan","Khám phá dữ liệu","Không gian phân biệt","So sánh mô hình","Lựa chọn chỉ tiêu","Dự đoán","Chi phí phân loại"];
+const pages = ["Tổng quan","Khám phá dữ liệu","Không gian phân biệt","So sánh mô hình","Lựa chọn chỉ tiêu","Dự đoán","Chi phí phân loại","Ranh giới LDA/QDA","Lachenbruch","Nhập dữ liệu","Báo cáo","Trình chiếu"];
 let row=81, page=0, draw=null, exportRows=[];
 const classes=[1,2,3];
 const argmax = a => a.indexOf(Math.max(...a));
@@ -30,7 +30,7 @@ function csv(headers,rows){
 }
 document.addEventListener("click",e=>{
   if(e.target.id==="csv"){
-    const content=exportRows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(",")).join("\r\n");
+    const content=exportRows.map(r=>r.map(v=>'"'+(custom && typeof v==="string" && /^[=+@-]/.test(v)?"'"+v:String(v)).replaceAll('"','""')+'"').join(",")).join("\r\n");
     const url=URL.createObjectURL(new Blob(["\ufeff",content],{type:"text/csv;charset=utf-8"}));
     download(url,page+".csv");
     setTimeout(()=>URL.revokeObjectURL(url),2000);
@@ -111,9 +111,12 @@ function projection(mode,chosen){
   plot(WINE[mode],mode==="PCA"?["PC1 (36,20%)","PC2 (19,21%)"]:["LD1 (72,98%)","LD2 (27,02%)"],chosen);
 }
 function space(){
-  $("work").innerHTML=`<div class="controls">${select("mode","Phép chiếu",pairs(["PCA","Fisher"]))}</div>${chart}<p id="interpret"></p>`;
+  $("work").innerHTML=`<div class="controls">${select("mode","Phép chiếu",pairs(["PCA","Fisher"]))}</div>${chart}<p id="interpret"></p><div id="weights"></div>`;
   function update(){
     projection($("mode").value,()=>{});
+    const max=Math.max(...WINE.weights.flat().map(Math.abs));
+    $("weights").innerHTML=$("mode").value!=="Fisher"?"":'<h2>Hệ số trên hai trục phân biệt</h2><p>Giá trị ứng với mức tăng một độ lệch chuẩn của từng chỉ tiêu khi giữ các chỉ tiêu khác cố định. Dấu của hệ số phụ thuộc chiều trục.</p>'+
+      table(["Chỉ tiêu","LD1","LD2"],WINE.weights.map((r,i)=>[names[i],...r.map(v=>`<span class="coef"><i style="left:${50+Math.min(v,0)*50/max}%;width:${Math.abs(v)*50/max}%"></i></span> ${fmt(v,3)}`)]));
     $("interpret").textContent=$("mode").value==="PCA"?"Hai thành phần chính giải thích 55,41% phương sai. PCA không dùng nhãn lớp.":"Hai hướng Fisher mô tả sự phân tách giữa các lớp. Các ma trận hiệp phương sai khác nhau nên phép chiếu này chỉ dùng để minh họa.";
   }
   $("mode").onchange=update;update();
@@ -244,18 +247,29 @@ function costs(){
   $("preset").onchange=reset;$("k").onchange=update;reset();
 }
 function go(i){
-  page=i;draw=null;
+  clearInterval(timer);
+  timer=null;draw=null;exportRows=[];
+  if(i===11){previousPage=page;slide=0;}
+  page=i;
+  document.body.classList.toggle("presenting",i===11);
+  const items=custom?[0,5,7,8,9,10,11]:pages.map((_,j)=>j);
+  document.querySelector("nav").innerHTML=items.map(j=>`<button data-page="${j}" aria-current="${i===j?"page":"false"}">${icon(j)}${pages[j]}</button>`).join("");
+  document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>go(+b.dataset.page));
+  $("mobile").innerHTML=items.map(j=>`<option value="${j}">${pages[j]}</option>`).join("");
   $("mobile").value=i;
-  document.querySelector("h1").textContent=i===0?"Phân loại giống nho":pages[i];
-  document.querySelectorAll("nav button").forEach((b,j)=>b.setAttribute("aria-current",i===j?"page":"false"));
-  [overview,explore,space,compare,selection,prediction,costs][i]();
+  document.querySelector(".source").hidden=!!custom;
+  document.querySelector("footer").hidden=!!custom;
+  $("scope").innerHTML=custom?`${esc(custom.title)} · ${custom.x.length} quan sát <button id="restore">Trở về Wine</button>`:"";
+  if(custom)$("restore").onclick=()=>{custom=null;go(0);};
+  document.querySelector("h1").textContent=i===0&&!custom?"Phân loại giống nho":pages[i];
+  [custom?userOverview:overview,explore,space,compare,selection,custom?userPrediction:prediction,costs,boundary,lachenbruch,importData,report,slides][i]();
   window.scrollTo(0,0);
 }
-$("version").textContent="Phân tích Wine · v"+WINE.version;
-document.querySelector("nav").insertAdjacentHTML("afterend",select("mobile","Chọn nội dung",pages.map((name,i)=>[i,name])));
+$("version").textContent="Wine Discriminant Lab · v"+WINE.version;
+document.querySelector("nav").insertAdjacentHTML("afterend",select("mobile","Chọn nội dung",[]));
 $("mobile").onchange=()=>go(+$("mobile").value);
-document.querySelector("nav").innerHTML=pages.map(p=>"<button>"+p+"</button>").join("");
-document.querySelectorAll("nav button").forEach((b,i)=>b.onclick=()=>go(i));
+$("present").onclick=()=>go(11);
+$("report").onclick=()=>go(10);
 $("theme").onclick=()=>{
   const dark=document.body.classList.toggle("dark");
   $("theme").textContent=dark?"Giao diện sáng":"Giao diện tối";draw?.();
