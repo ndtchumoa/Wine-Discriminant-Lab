@@ -1,0 +1,52 @@
+:root{--paper:white;--ink:#073b3a;--soft:#eff6f1;--edge:#d5e4dc;--accent:#0b6e4f;--sub:#486a61;--dot:#073b3a}
+body.dark{--paper:#102522;--ink:#f0faf5;--soft:#193530;--edge:#37564a;--accent:#6bd699;--sub:#acd3c7;--dot:#9ce7ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);display:grid;grid-template-columns:260px minmax(0,1fr);font:16px/1.5 Figtree,system-ui,sans-serif}
+aside{background:var(--soft);padding:46px 22px;position:sticky;top:0;height:100vh}
+aside strong{font-size:20px;display:block;margin:0 0 28px 8px}
+nav{display:grid;gap:5px}
+nav button{text-align:left;padding:12px;border:0;background:transparent;white-space:nowrap}
+nav button[aria-current=page],button.active{background:#0b6e4f;color:white}
+.source,footer{color:var(--sub);font-size:14px;border-top:1px solid var(--edge);margin-top:36px;padding:20px 8px}
+main{padding:24px clamp(20px,4vw,72px);max-width:1430px;width:100%;margin:auto;min-height:100vh}
+header,.tools,.controls,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;color:var(--sub);font-size:14px}
+.tools button,.tools a{font-size:14px;padding:6px 10px}
+a{color:var(--accent);text-underline-offset:3px}
+h1{font-size:clamp(29px,3vw,44px);letter-spacing:-.025em;line-height:1.16;margin:32px 0 14px}
+h2{font-size:21px;margin:6px 0 16px}
+button,select,input{background:var(--paper);border:1px solid var(--edge);padding:9px 12px;font:inherit;color:var(--ink);border-radius:8px;max-width:100%}
+button,select{cursor:pointer}
+button:hover,select:hover{box-shadow:inset 0 0 0 1px var(--accent)}
+:focus-visible{outline:3px solid #08a045;outline-offset:2px}
+label{display:grid;gap:6px;min-width:0;font-size:15px}
+.controls{margin:20px 0;align-items:end}
+.stats{background:#073b3a;color:white;display:grid;grid-template-columns:repeat(4,1fr);padding:20px 26px;border-radius:14px;gap:18px;margin:22px 0 32px;font-size:15px}
+.stats b{display:block;font-size:clamp(25px,2.4vw,36px);font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,2fr) minmax(255px,1fr);gap:28px;margin:20px 0}
+.panel{background:var(--soft);padding:22px;border-radius:14px;align-self:start}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.legend,small,.note{color:var(--sub);font-size:14px}
+.legend{margin-bottom:8px}
+canvas{display:block;width:100%;height:365px;cursor:crosshair;touch-action:pan-y}
+progress{width:100%;height:12px;accent-color:#08a045;display:block;margin:5px 0 14px}
+.scroll{overflow:auto;max-height:480px;border:1px solid var(--edge);border-radius:10px;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{text-align:right;white-space:nowrap;padding:12px 15px;border-bottom:1px solid var(--edge)}
+th{position:sticky;top:0;background:var(--soft)}
+th:first-child,td:first-child{text-align:left}
+tbody tr:hover{background:var(--soft)}
+@media(max-width:980px){body{display:block}aside{position:static;height:auto;padding:14px 16px}aside strong{margin:0 0 10px}nav{display:flex;overflow-x:auto;padding:4px}nav button{padding:8px 12px}.source{display:none}main{padding:16px 20px}.split{gap:16px}}
+@media(max-width:700px){.split{grid-template-columns:1fr}.stats,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{padding:16px;gap:12px;font-size:14px}.tools{gap:6px}.tools button,.tools a{padding:6px;font-size:13px}header>span{display:none}h1{margin-top:18px}canvas{height:300px}.panel{padding:16px}main{padding:16px}input,select{font-size:16px}.controls>*{max-width:100%}}
+aside>label{display:none}
+.grid input,.grid label,.grid,.split>*{min-width:0;width:100%}
+.legend span:first-child{color:var(--dot)}
+.legend span:nth-child(2){color:var(--accent)}
+progress{height:8px;border:0;border-radius:6px;overflow:hidden}
+progress::-webkit-progress-bar{background:var(--edge)}
+progress::-webkit-progress-value{background:var(--accent)}
+@media(max-width:700px){
+nav{display:none}aside>label{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px}
+aside select{min-width:0;width:100%}.split{grid-template-columns:minmax(0,1fr)}
+.grid label{overflow-wrap:anywhere}
+}

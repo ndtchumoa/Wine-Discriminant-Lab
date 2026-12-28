@@ -62,7 +62,7 @@ uv run --locked python -m wine_lab.selection
 uv run --locked python -m wine_lab.bayes
 uv run --locked python -m wine_lab.publication
 uv run --locked python -m pytest -q
-uv run --locked streamlit run app/main.py --server.address 127.0.0.1
+uv run --locked python -m demo.build
 ```
 
-Các báo cáo và tham số đi kèm cho phép mở ứng dụng sau khi đồng bộ thư viện. Chỉ cần chạy lại các mô-đun phân tích khi muốn tái lập kết quả. Tệp `environment.json` ghi phiên bản Python, thư viện, mã băm dữ liệu và tệp khóa, giá trị khởi tạo 42 khi chia bốn phần mẫu và commit nền tại thời điểm xuất. Tệp `parameters.json` lưu tham số phân loại và tọa độ phép chiếu. Không dùng dữ liệu từ máy chủ bên ngoài lúc dự đoán.
+Mở `dist/pages/index.html` hoặc giải nén ZIP rồi mở `index.html`. Không cần máy chủ. Cài Node.js 24 nếu muốn chạy kiểm thử đối chiếu JavaScript. Chỉ cần chạy lại các mô-đun phân tích khi muốn tái lập kết quả. Tệp `environment.json` ghi phiên bản Python, thư viện, mã băm dữ liệu và tệp khóa, giá trị khởi tạo 42 khi chia bốn phần mẫu và commit nền tại thời điểm xuất. Tệp `parameters.json` lưu tham số phân loại và tọa độ phép chiếu. Không dùng dữ liệu từ máy chủ bên ngoài lúc dự đoán.

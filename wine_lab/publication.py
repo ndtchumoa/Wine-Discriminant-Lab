@@ -1,4 +1,4 @@
-"""Prepare the read-only parameters used by the Streamlit application."""
+"""Prepare the read-only parameters used by the browser demo."""
 import json
 import platform
 import subprocess
@@ -55,7 +55,7 @@ def main():
     metadata = dict(base_commit=rev, python=platform.python_version(), batch_seed=42,
                     sha256=DIGEST, lock_sha256=sha256((ROOT/"uv.lock").read_bytes()).hexdigest(),
                     versions={p: version(p) for p in ["numpy", "pandas", "matplotlib", "scipy",
-                                                      "scikit-learn", "streamlit", "plotly"]})
+                                                      "scikit-learn"]})
     for name, data in [("parameters", prepare()), ("environment", metadata)]:
         (OUT/f"{name}.json").write_text(json.dumps(data, indent=2, allow_nan=False)+"\n",
                                        encoding="utf8")
