@@ -1,0 +1,10 @@
+model,actual,pred1,pred2,pred3
+majority,1,0,59,0
+majority,2,0,71,0
+majority,3,0,48,0
+lda,1,59,0,0
+lda,2,1,69,1
+lda,3,0,0,48
+qda,1,59,0,0
+qda,2,1,70,0
+qda,3,0,0,48

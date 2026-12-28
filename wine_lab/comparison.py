@@ -2,18 +2,14 @@
 import numpy as np
 import pandas as pd
 from matplotlib.figure import Figure
-from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import confusion_matrix
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
 
 from .audit import MIDNIGHT, ROOT, confusion_palette, png_bytes
-from .discriminant import evaluate, sample
+from .discriminant import evaluate, sample, scores
 
 LABELS = [1, 2, 3]
-NAMES = {"majority": "Lớp phổ biến nhất", "box": "Phân biệt (Box’s M)",
-         "logistic": "Logistic đa thức"}
+NAMES = {"majority": "Lớp phổ biến nhất", "lda": "LDA", "qda": "QDA"}
 PRIORS = np.full(3, 1 / 3)
 COSTS = np.ones((3, 3)) - np.eye(3)
 
@@ -42,16 +38,16 @@ def compare(x, y):
     base = evaluate(x, y)
     rows = base[["row", "actual", "method_loo", "loo"]].rename(
         columns={"method_loo": "method", "loo": "box"}).copy()
-    majority, logistic = [], []
+    majority, lda, qda = [], [], []
     for i in range(len(y)):
         keep = np.arange(len(y)) != i
         majority.append(np.bincount(y[keep]).argmax())
-        model = make_pipeline(StandardScaler(),
-                              LogisticRegression(max_iter=2000, tol=1e-7))
-        model.fit(x[keep], y[keep])
-        logistic.append(model.predict(x[[i]])[0])
+        for method, labels in [("LDA", lda), ("QDA", qda)]:
+            points = scores(x[keep], y[keep], x[[i]], method)
+            labels.append(LABELS[points.argmax()])
     rows["majority"] = majority
-    rows["logistic"] = logistic
+    rows["lda"] = lda
+    rows["qda"] = qda
     return rows
 
 
@@ -83,7 +79,7 @@ def confusion_plot(matrices):
 
 
 def main():
-    out = ROOT / "reports/comparison"
+    out = ROOT / "reports/03_model_comparison"
     out.mkdir(parents=True, exist_ok=True)
     rows = compare(*sample())
     summary, matrices = summarize(rows)
@@ -92,7 +88,7 @@ def main():
     (out / "confusion.png").write_bytes(png_bytes(confusion_plot(matrices)))
     print(summary.to_string(index=False))
     print(matrices)
-    print(rows[(rows.box != rows.actual) | (rows.logistic != rows.actual)])
+    print(rows[(rows.lda != rows.actual) | (rows.qda != rows.actual)])
 
 
 if __name__ == "__main__":

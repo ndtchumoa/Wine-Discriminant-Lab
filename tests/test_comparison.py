@@ -15,34 +15,35 @@ def test_each_observation_once(predictions):
     np.testing.assert_array_equal(predictions.row, np.arange(1, 179))
     np.testing.assert_array_equal(predictions.actual, y)
     assert predictions.method.eq("QDA").all()
+    assert predictions.qda.equals(predictions.box)
+    assert predictions.loc[predictions.lda != predictions.actual, "row"].tolist() == [97, 122]
     assert predictions.majority.eq(2).all()
-    prev = pd.read_csv(cv.ROOT / "reports/discriminant_predictions.csv")
+    prev = pd.read_csv(cv.ROOT / "reports/02_discriminant_analysis/predictions.csv")
     np.testing.assert_array_equal(predictions.box, prev.loo)
 
 
 def test_test_row_excluded_from_training(monkeypatch):
-    # Track row membership at the scaler, before any logistic transformation.
     x, y = cv.sample()
-    held_out = []
-    original = cv.StandardScaler.fit
+    held_out = {"LDA": [], "QDA": []}
+    original = cv.scores
 
-    def check(self, train, labels, **kwargs):
+    def check(train, labels, test, method):
         assert len(train) == len(y) - 1
-        missing = set(map(tuple, x)) - set(map(tuple, train))
-        assert len(missing) == 1
-        held_out.append(missing.pop())
-        return original(self, train, labels, **kwargs)
+        assert not (train == test).all(axis=1).any()
+        held_out[method].append(tuple(test[0]))
+        return original(train, labels, test, method)
 
-    monkeypatch.setattr(cv.StandardScaler, "fit", check)
+    monkeypatch.setattr(cv, "scores", check)
     cv.compare(x, y)
-    assert held_out == list(map(tuple, x))
+    for rows in held_out.values():
+        assert rows == list(map(tuple, x))
 
 
 def test_class_counts_and_costs(predictions):
     table, matrices = cv.summarize(predictions)
-    assert table.errors.tolist() == [107, 1, 3]
+    assert table.errors.tolist() == [107, 2, 1]
     np.testing.assert_allclose(table.error_rate + table.accuracy, 1)
-    np.testing.assert_allclose(table.ecm, [2/3, 1/(3*71), (2/71 + 1/48)/3])
+    np.testing.assert_allclose(table.ecm, [2/3, 2/(3*71), 1/(3*71)])
     totals = matrices[["pred1", "pred2", "pred3"]].sum(axis=1)
     assert totals.tolist() == [59, 71, 48] * 3
 

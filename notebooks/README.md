@@ -4,9 +4,11 @@
 
 [02 · Phân tích phân biệt và phân loại giống nho](02_discriminant_analysis.ipynb) khảo sát giả định, chọn phương pháp bằng Box's M và ước lượng sai số phân loại.
 
-[03 · So sánh mô hình phân loại](03_model_comparison.ipynb) so sánh ba phương án bằng phương pháp Lachenbruch trên cùng 178 quan sát.
+[03 · So sánh mô hình phân loại](03_model_comparison.ipynb) so sánh LDA, QDA và lớp phổ biến nhất bằng phương pháp Lachenbruch trên cùng 178 quan sát.
 
-Cả ba notebook chạy độc lập từ dữ liệu gốc.
+[04 · Lựa chọn chỉ tiêu phân loại giống nho](04_feature_selection.ipynb) so sánh các phương án rút gọn với phương án đủ 13 chỉ tiêu bằng phương pháp Lachenbruch.
+
+Cả bốn notebook chạy độc lập từ dữ liệu gốc.
 
 ## Chuẩn bị môi trường
 
@@ -14,10 +16,18 @@ Chạy từ thư mục gốc của repo.
 
 ```powershell
 uv sync --locked --python 3.12
-uv run jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb notebooks/03_model_comparison.ipynb
+uv run jupyter nbconvert --execute --ExecutePreprocessor.timeout=300 --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb notebooks/03_model_comparison.ipynb notebooks/04_feature_selection.ipynb
 ```
 
 Trong VS Code, chọn kernel Python trong `.venv` rồi chọn **Run All**.
+
+## Notebook 04 · Lựa chọn chỉ tiêu
+
+1. So sánh 2.379 tổ hợp, xác định các trường hợp đồng hạng và phân tích từng lỗi.
+2. Chọn biến từng bước theo tiêu chuẩn Fisher trên từng tập huấn luyện.
+3. Đánh giá độ ổn định và tỷ lệ sai.
+4. Đối chiếu ma trận nhầm lẫn, tỷ lệ sai theo lớp và ECM.
+5. Diễn giải kết quả và phạm vi kết luận.
 
 ## Notebook 03 · So sánh mô hình
 
@@ -32,7 +42,7 @@ Trong VS Code, chọn kernel Python trong `.venv` rồi chọn **Run All**.
 
 1. Đọc đồ thị Q–Q của khoảng cách Mahalanobis và kiểm tra ma trận hiệp phương sai.
 2. Kiểm định Box's M ở mức 5%. Chọn QDA nếu bác bỏ H₀, chọn LDA và minh họa Fisher nếu chưa đủ cơ sở bác bỏ H₀.
-3. Tính điểm của mô hình đã chọn cho quan sát thứ 82, đối chiếu với scikit-learn.
+3. Tính điểm của mô hình đã chọn cho quan sát thứ 82, đối chiếu với logarit mật độ chuẩn đa biến.
 4. So sánh APER với LOOCV, đọc ma trận nhầm lẫn và xác định từng quan sát bị phân loại sai.
 5. Diễn giải kết quả và giới hạn của phép so sánh.
 

@@ -24,7 +24,7 @@ Mẫu nghiên cứu gồm 178 quan sát. Mỗi quan sát tương ứng với m�
 
 ## Kiểm tra và xử lý
 
-Bản gốc được tải ngày 25/12/2026 và giữ nguyên nội dung. Lệnh `uv run python -m wine_lab.audit --refresh` chỉ thay bản cục bộ khi mã SHA-256 của tệp tải về khớp với giá trị đã lưu. Xem [kết quả kiểm tra](../reports/audit.json) để tra cứu mã băm và địa chỉ tải.
+Bản gốc được tải ngày 25/12/2026 và giữ nguyên nội dung. Lệnh `uv run python -m wine_lab.audit --refresh` chỉ thay bản cục bộ khi mã SHA-256 của tệp tải về khớp với giá trị đã lưu. Xem [kết quả kiểm tra](../reports/01_data_exploration/audit.json) để tra cứu mã băm và địa chỉ tải.
 
 Chương trình dừng nếu cấu trúc, số quan sát theo lớp hoặc dữ liệu đầu vào không hợp lệ, bao gồm giá trị thiếu, giá trị vô hạn và dòng trùng. Tệp `processed/wine.csv` có thêm tên cột và giữ nguyên thứ tự dòng. Vì dữ liệu gốc xếp theo lớp, chỉ 13 biến trong bảng được dùng để dự báo. Số dòng, nhãn, cờ ngoại lệ và mã lượt chia dữ liệu đều bị loại khỏi ma trận đầu vào.
 

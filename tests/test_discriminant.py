@@ -1,9 +1,8 @@
 import numpy as np
 import pytest
 from sklearn.decomposition import PCA
-from sklearn.discriminant_analysis import (
-    LinearDiscriminantAnalysis, QuadraticDiscriminantAnalysis,
-)
+from scipy.linalg import eigvalsh
+from scipy.stats import multivariate_normal
 from sklearn.model_selection import LeaveOneOut
 
 from wine_lab.discriminant import box_m, projection_plot, evaluate, projections, sample, scores, standardized
@@ -19,31 +18,38 @@ def test_projection_spaces():
     z = standardized(x)
     pc, ratio, ld, roots = projections(x, y)
     pca = PCA(n_components=2, svd_solver="full").fit(z)
-    fisher = LinearDiscriminantAnalysis(solver="svd").fit(z, y)
+    parts = [z[y == k] for k in np.unique(y)]
+    means = np.array([g.mean(0) for g in parts])
+    w = sum((len(g)-1)*np.cov(g.T) for g in parts)
+    expected = eigvalsh(2*np.cov(means.T), w)[-2:][::-1]
     np.testing.assert_allclose(ratio, pca.explained_variance_ratio_)
-    np.testing.assert_allclose(roots / roots.sum(), fisher.explained_variance_ratio_)
-    for actual, expected in [(pc, pca.transform(z)), (ld, fisher.transform(z))]:
-        np.testing.assert_allclose(projector(actual), projector(expected), atol=1e-9)
+    np.testing.assert_allclose(roots, expected)
+    np.testing.assert_allclose(projector(pc), projector(pca.transform(z)), atol=1e-9)
+    pooled = sum((len(g)-1)*np.cov(g.T) for g in [ld[y == k] for k in np.unique(y)])
+    np.testing.assert_allclose(pooled / (len(y)-3), np.eye(2), atol=1e-9)
 
 
-@pytest.mark.parametrize("method,estimator", [
-    ("LDA", LinearDiscriminantAnalysis),
-    ("QDA", QuadraticDiscriminantAnalysis),
-])
-def test_scores_and_predictions(method, estimator):
+@pytest.mark.parametrize("method", ["LDA", "QDA"])
+def test_scores_and_predictions(method):
     x, y = sample()
 
-    priors = np.full(3, 1 / 3)
     all_rows = np.arange(len(y))
     splits = [(all_rows, all_rows), *LeaveOneOut().split(x)]
     for train, test in splits:
-        ref = estimator(priors=priors).fit(x[train], y[train])
-        expected = ref.decision_function(x[test])
+        parts = [x[train][y[train] == k] for k in np.unique(y)]
+        covs = [np.cov(g.T) for g in parts]
+        if method == "LDA":
+            pooled = np.average(covs, axis=0, weights=[len(g)-1 for g in parts])
+            covs = [pooled]*3
+        expected = np.column_stack([
+            multivariate_normal.logpdf(x[test], mean=g.mean(0), cov=c)
+            for g, c in zip(parts, covs)
+        ])
         actual = scores(x[train], y[train], x[test], method)
         # A common additive term has no effect on posterior odds.
         np.testing.assert_allclose(actual - actual[:, :1], expected - expected[:, :1],
                                    atol=1e-8, rtol=1e-9)
-        np.testing.assert_array_equal(np.unique(y)[actual.argmax(axis=1)], ref.predict(x[test]))
+        np.testing.assert_array_equal(actual.argmax(axis=1), expected.argmax(axis=1))
 
 
 def test_wine_box_m_and_predictions():

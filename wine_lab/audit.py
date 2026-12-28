@@ -135,10 +135,10 @@ def main():
     parser.add_argument("--refresh", action="store_true")
     frame = load(parser.parse_args().refresh)
     audit, table, flags = summarize(frame)
-    out = ROOT / "reports"
+    out = ROOT / "reports/01_data_exploration"
     clean = ROOT / "data/processed"
     for folder in [out, clean]:
-        folder.mkdir(exist_ok=True)
+        folder.mkdir(parents=True, exist_ok=True)
     frame.to_csv(clean / "wine.csv", index=False)
     flags.to_csv(clean / "flags.csv", index=False)
     (out / "audit.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf8")

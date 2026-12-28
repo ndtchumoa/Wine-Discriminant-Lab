@@ -1,0 +1,1603 @@
+k,features,row,actual,method,predicted
+1,flavanoids,1,1,QDA,1
+1,flavanoids,2,1,QDA,1
+1,flavanoids,3,1,QDA,1
+1,flavanoids,4,1,QDA,1
+1,flavanoids,5,1,QDA,1
+1,flavanoids,6,1,QDA,1
+1,flavanoids,7,1,QDA,1
+1,flavanoids,8,1,QDA,1
+1,flavanoids,9,1,QDA,1
+1,flavanoids,10,1,QDA,1
+1,flavanoids,11,1,QDA,1
+1,flavanoids,12,1,QDA,2
+1,flavanoids,13,1,QDA,1
+1,flavanoids,14,1,QDA,1
+1,flavanoids,15,1,QDA,1
+1,flavanoids,16,1,QDA,1
+1,flavanoids,17,1,QDA,1
+1,flavanoids,18,1,QDA,1
+1,flavanoids,19,1,QDA,1
+1,flavanoids,20,1,QDA,1
+1,flavanoids,21,1,QDA,1
+1,flavanoids,22,1,QDA,2
+1,flavanoids,23,1,QDA,1
+1,flavanoids,24,1,QDA,2
+1,flavanoids,25,1,QDA,1
+1,flavanoids,26,1,QDA,1
+1,flavanoids,27,1,QDA,1
+1,flavanoids,28,1,QDA,2
+1,flavanoids,29,1,QDA,1
+1,flavanoids,30,1,QDA,2
+1,flavanoids,31,1,QDA,1
+1,flavanoids,32,1,QDA,1
+1,flavanoids,33,1,QDA,1
+1,flavanoids,34,1,QDA,1
+1,flavanoids,35,1,QDA,1
+1,flavanoids,36,1,QDA,1
+1,flavanoids,37,1,QDA,1
+1,flavanoids,38,1,QDA,2
+1,flavanoids,39,1,QDA,1
+1,flavanoids,40,1,QDA,1
+1,flavanoids,41,1,QDA,1
+1,flavanoids,42,1,QDA,1
+1,flavanoids,43,1,QDA,1
+1,flavanoids,44,1,QDA,1
+1,flavanoids,45,1,QDA,1
+1,flavanoids,46,1,QDA,1
+1,flavanoids,47,1,QDA,1
+1,flavanoids,48,1,QDA,1
+1,flavanoids,49,1,QDA,1
+1,flavanoids,50,1,QDA,1
+1,flavanoids,51,1,QDA,1
+1,flavanoids,52,1,QDA,1
+1,flavanoids,53,1,QDA,1
+1,flavanoids,54,1,QDA,1
+1,flavanoids,55,1,QDA,1
+1,flavanoids,56,1,QDA,1
+1,flavanoids,57,1,QDA,1
+1,flavanoids,58,1,QDA,1
+1,flavanoids,59,1,QDA,1
+1,flavanoids,60,2,QDA,3
+1,flavanoids,61,2,QDA,3
+1,flavanoids,62,2,QDA,2
+1,flavanoids,63,2,QDA,2
+1,flavanoids,64,2,QDA,1
+1,flavanoids,65,2,QDA,2
+1,flavanoids,66,2,QDA,1
+1,flavanoids,67,2,QDA,1
+1,flavanoids,68,2,QDA,2
+1,flavanoids,69,2,QDA,2
+1,flavanoids,70,2,QDA,3
+1,flavanoids,71,2,QDA,3
+1,flavanoids,72,2,QDA,1
+1,flavanoids,73,2,QDA,2
+1,flavanoids,74,2,QDA,1
+1,flavanoids,75,2,QDA,2
+1,flavanoids,76,2,QDA,2
+1,flavanoids,77,2,QDA,2
+1,flavanoids,78,2,QDA,2
+1,flavanoids,79,2,QDA,2
+1,flavanoids,80,2,QDA,1
+1,flavanoids,81,2,QDA,2
+1,flavanoids,82,2,QDA,1
+1,flavanoids,83,2,QDA,2
+1,flavanoids,84,2,QDA,2
+1,flavanoids,85,2,QDA,2
+1,flavanoids,86,2,QDA,2
+1,flavanoids,87,2,QDA,2
+1,flavanoids,88,2,QDA,2
+1,flavanoids,89,2,QDA,2
+1,flavanoids,90,2,QDA,2
+1,flavanoids,91,2,QDA,2
+1,flavanoids,92,2,QDA,3
+1,flavanoids,93,2,QDA,2
+1,flavanoids,94,2,QDA,2
+1,flavanoids,95,2,QDA,2
+1,flavanoids,96,2,QDA,2
+1,flavanoids,97,2,QDA,3
+1,flavanoids,98,2,QDA,1
+1,flavanoids,99,2,QDA,1
+1,flavanoids,100,2,QDA,1
+1,flavanoids,101,2,QDA,2
+1,flavanoids,102,2,QDA,2
+1,flavanoids,103,2,QDA,2
+1,flavanoids,104,2,QDA,2
+1,flavanoids,105,2,QDA,2
+1,flavanoids,106,2,QDA,2
+1,flavanoids,107,2,QDA,2
+1,flavanoids,108,2,QDA,2
+1,flavanoids,109,2,QDA,2
+1,flavanoids,110,2,QDA,1
+1,flavanoids,111,2,QDA,1
+1,flavanoids,112,2,QDA,2
+1,flavanoids,113,2,QDA,2
+1,flavanoids,114,2,QDA,2
+1,flavanoids,115,2,QDA,2
+1,flavanoids,116,2,QDA,2
+1,flavanoids,117,2,QDA,2
+1,flavanoids,118,2,QDA,2
+1,flavanoids,119,2,QDA,3
+1,flavanoids,120,2,QDA,2
+1,flavanoids,121,2,QDA,1
+1,flavanoids,122,2,QDA,2
+1,flavanoids,123,2,QDA,2
+1,flavanoids,124,2,QDA,1
+1,flavanoids,125,2,QDA,1
+1,flavanoids,126,2,QDA,1
+1,flavanoids,127,2,QDA,1
+1,flavanoids,128,2,QDA,2
+1,flavanoids,129,2,QDA,2
+1,flavanoids,130,2,QDA,2
+1,flavanoids,131,3,QDA,3
+1,flavanoids,132,3,QDA,3
+1,flavanoids,133,3,QDA,3
+1,flavanoids,134,3,QDA,3
+1,flavanoids,135,3,QDA,3
+1,flavanoids,136,3,QDA,3
+1,flavanoids,137,3,QDA,3
+1,flavanoids,138,3,QDA,3
+1,flavanoids,139,3,QDA,3
+1,flavanoids,140,3,QDA,3
+1,flavanoids,141,3,QDA,3
+1,flavanoids,142,3,QDA,3
+1,flavanoids,143,3,QDA,3
+1,flavanoids,144,3,QDA,3
+1,flavanoids,145,3,QDA,3
+1,flavanoids,146,3,QDA,3
+1,flavanoids,147,3,QDA,3
+1,flavanoids,148,3,QDA,3
+1,flavanoids,149,3,QDA,3
+1,flavanoids,150,3,QDA,2
+1,flavanoids,151,3,QDA,2
+1,flavanoids,152,3,QDA,2
+1,flavanoids,153,3,QDA,2
+1,flavanoids,154,3,QDA,3
+1,flavanoids,155,3,QDA,3
+1,flavanoids,156,3,QDA,3
+1,flavanoids,157,3,QDA,3
+1,flavanoids,158,3,QDA,3
+1,flavanoids,159,3,QDA,2
+1,flavanoids,160,3,QDA,3
+1,flavanoids,161,3,QDA,3
+1,flavanoids,162,3,QDA,3
+1,flavanoids,163,3,QDA,3
+1,flavanoids,164,3,QDA,3
+1,flavanoids,165,3,QDA,3
+1,flavanoids,166,3,QDA,3
+1,flavanoids,167,3,QDA,3
+1,flavanoids,168,3,QDA,3
+1,flavanoids,169,3,QDA,3
+1,flavanoids,170,3,QDA,3
+1,flavanoids,171,3,QDA,3
+1,flavanoids,172,3,QDA,3
+1,flavanoids,173,3,QDA,3
+1,flavanoids,174,3,QDA,3
+1,flavanoids,175,3,QDA,3
+1,flavanoids,176,3,QDA,3
+1,flavanoids,177,3,QDA,3
+1,flavanoids,178,3,QDA,3
+2,flavanoids + color_intensity,1,1,QDA,1
+2,flavanoids + color_intensity,2,1,QDA,1
+2,flavanoids + color_intensity,3,1,QDA,1
+2,flavanoids + color_intensity,4,1,QDA,1
+2,flavanoids + color_intensity,5,1,QDA,1
+2,flavanoids + color_intensity,6,1,QDA,1
+2,flavanoids + color_intensity,7,1,QDA,1
+2,flavanoids + color_intensity,8,1,QDA,1
+2,flavanoids + color_intensity,9,1,QDA,1
+2,flavanoids + color_intensity,10,1,QDA,1
+2,flavanoids + color_intensity,11,1,QDA,1
+2,flavanoids + color_intensity,12,1,QDA,1
+2,flavanoids + color_intensity,13,1,QDA,1
+2,flavanoids + color_intensity,14,1,QDA,1
+2,flavanoids + color_intensity,15,1,QDA,1
+2,flavanoids + color_intensity,16,1,QDA,1
+2,flavanoids + color_intensity,17,1,QDA,1
+2,flavanoids + color_intensity,18,1,QDA,1
+2,flavanoids + color_intensity,19,1,QDA,1
+2,flavanoids + color_intensity,20,1,QDA,1
+2,flavanoids + color_intensity,21,1,QDA,1
+2,flavanoids + color_intensity,22,1,QDA,1
+2,flavanoids + color_intensity,23,1,QDA,2
+2,flavanoids + color_intensity,24,1,QDA,2
+2,flavanoids + color_intensity,25,1,QDA,2
+2,flavanoids + color_intensity,26,1,QDA,2
+2,flavanoids + color_intensity,27,1,QDA,1
+2,flavanoids + color_intensity,28,1,QDA,2
+2,flavanoids + color_intensity,29,1,QDA,1
+2,flavanoids + color_intensity,30,1,QDA,1
+2,flavanoids + color_intensity,31,1,QDA,1
+2,flavanoids + color_intensity,32,1,QDA,1
+2,flavanoids + color_intensity,33,1,QDA,1
+2,flavanoids + color_intensity,34,1,QDA,1
+2,flavanoids + color_intensity,35,1,QDA,1
+2,flavanoids + color_intensity,36,1,QDA,1
+2,flavanoids + color_intensity,37,1,QDA,1
+2,flavanoids + color_intensity,38,1,QDA,1
+2,flavanoids + color_intensity,39,1,QDA,2
+2,flavanoids + color_intensity,40,1,QDA,1
+2,flavanoids + color_intensity,41,1,QDA,1
+2,flavanoids + color_intensity,42,1,QDA,1
+2,flavanoids + color_intensity,43,1,QDA,1
+2,flavanoids + color_intensity,44,1,QDA,1
+2,flavanoids + color_intensity,45,1,QDA,1
+2,flavanoids + color_intensity,46,1,QDA,1
+2,flavanoids + color_intensity,47,1,QDA,1
+2,flavanoids + color_intensity,48,1,QDA,1
+2,flavanoids + color_intensity,49,1,QDA,1
+2,flavanoids + color_intensity,50,1,QDA,1
+2,flavanoids + color_intensity,51,1,QDA,1
+2,flavanoids + color_intensity,52,1,QDA,1
+2,flavanoids + color_intensity,53,1,QDA,1
+2,flavanoids + color_intensity,54,1,QDA,1
+2,flavanoids + color_intensity,55,1,QDA,1
+2,flavanoids + color_intensity,56,1,QDA,1
+2,flavanoids + color_intensity,57,1,QDA,1
+2,flavanoids + color_intensity,58,1,QDA,1
+2,flavanoids + color_intensity,59,1,QDA,1
+2,flavanoids + color_intensity,60,2,QDA,2
+2,flavanoids + color_intensity,61,2,QDA,2
+2,flavanoids + color_intensity,62,2,QDA,3
+2,flavanoids + color_intensity,63,2,QDA,2
+2,flavanoids + color_intensity,64,2,QDA,1
+2,flavanoids + color_intensity,65,2,QDA,2
+2,flavanoids + color_intensity,66,2,QDA,1
+2,flavanoids + color_intensity,67,2,QDA,1
+2,flavanoids + color_intensity,68,2,QDA,2
+2,flavanoids + color_intensity,69,2,QDA,2
+2,flavanoids + color_intensity,70,2,QDA,2
+2,flavanoids + color_intensity,71,2,QDA,2
+2,flavanoids + color_intensity,72,2,QDA,2
+2,flavanoids + color_intensity,73,2,QDA,2
+2,flavanoids + color_intensity,74,2,QDA,2
+2,flavanoids + color_intensity,75,2,QDA,2
+2,flavanoids + color_intensity,76,2,QDA,2
+2,flavanoids + color_intensity,77,2,QDA,2
+2,flavanoids + color_intensity,78,2,QDA,2
+2,flavanoids + color_intensity,79,2,QDA,2
+2,flavanoids + color_intensity,80,2,QDA,2
+2,flavanoids + color_intensity,81,2,QDA,2
+2,flavanoids + color_intensity,82,2,QDA,1
+2,flavanoids + color_intensity,83,2,QDA,2
+2,flavanoids + color_intensity,84,2,QDA,2
+2,flavanoids + color_intensity,85,2,QDA,2
+2,flavanoids + color_intensity,86,2,QDA,2
+2,flavanoids + color_intensity,87,2,QDA,2
+2,flavanoids + color_intensity,88,2,QDA,2
+2,flavanoids + color_intensity,89,2,QDA,2
+2,flavanoids + color_intensity,90,2,QDA,2
+2,flavanoids + color_intensity,91,2,QDA,2
+2,flavanoids + color_intensity,92,2,QDA,2
+2,flavanoids + color_intensity,93,2,QDA,2
+2,flavanoids + color_intensity,94,2,QDA,2
+2,flavanoids + color_intensity,95,2,QDA,2
+2,flavanoids + color_intensity,96,2,QDA,2
+2,flavanoids + color_intensity,97,2,QDA,2
+2,flavanoids + color_intensity,98,2,QDA,2
+2,flavanoids + color_intensity,99,2,QDA,2
+2,flavanoids + color_intensity,100,2,QDA,2
+2,flavanoids + color_intensity,101,2,QDA,2
+2,flavanoids + color_intensity,102,2,QDA,2
+2,flavanoids + color_intensity,103,2,QDA,2
+2,flavanoids + color_intensity,104,2,QDA,2
+2,flavanoids + color_intensity,105,2,QDA,2
+2,flavanoids + color_intensity,106,2,QDA,2
+2,flavanoids + color_intensity,107,2,QDA,2
+2,flavanoids + color_intensity,108,2,QDA,2
+2,flavanoids + color_intensity,109,2,QDA,2
+2,flavanoids + color_intensity,110,2,QDA,2
+2,flavanoids + color_intensity,111,2,QDA,2
+2,flavanoids + color_intensity,112,2,QDA,2
+2,flavanoids + color_intensity,113,2,QDA,2
+2,flavanoids + color_intensity,114,2,QDA,2
+2,flavanoids + color_intensity,115,2,QDA,2
+2,flavanoids + color_intensity,116,2,QDA,2
+2,flavanoids + color_intensity,117,2,QDA,2
+2,flavanoids + color_intensity,118,2,QDA,2
+2,flavanoids + color_intensity,119,2,QDA,2
+2,flavanoids + color_intensity,120,2,QDA,2
+2,flavanoids + color_intensity,121,2,QDA,2
+2,flavanoids + color_intensity,122,2,QDA,2
+2,flavanoids + color_intensity,123,2,QDA,2
+2,flavanoids + color_intensity,124,2,QDA,2
+2,flavanoids + color_intensity,125,2,QDA,2
+2,flavanoids + color_intensity,126,2,QDA,2
+2,flavanoids + color_intensity,127,2,QDA,2
+2,flavanoids + color_intensity,128,2,QDA,2
+2,flavanoids + color_intensity,129,2,QDA,2
+2,flavanoids + color_intensity,130,2,QDA,2
+2,flavanoids + color_intensity,131,3,QDA,2
+2,flavanoids + color_intensity,132,3,QDA,3
+2,flavanoids + color_intensity,133,3,QDA,3
+2,flavanoids + color_intensity,134,3,QDA,3
+2,flavanoids + color_intensity,135,3,QDA,3
+2,flavanoids + color_intensity,136,3,QDA,3
+2,flavanoids + color_intensity,137,3,QDA,3
+2,flavanoids + color_intensity,138,3,QDA,3
+2,flavanoids + color_intensity,139,3,QDA,3
+2,flavanoids + color_intensity,140,3,QDA,3
+2,flavanoids + color_intensity,141,3,QDA,3
+2,flavanoids + color_intensity,142,3,QDA,3
+2,flavanoids + color_intensity,143,3,QDA,3
+2,flavanoids + color_intensity,144,3,QDA,3
+2,flavanoids + color_intensity,145,3,QDA,3
+2,flavanoids + color_intensity,146,3,QDA,3
+2,flavanoids + color_intensity,147,3,QDA,3
+2,flavanoids + color_intensity,148,3,QDA,3
+2,flavanoids + color_intensity,149,3,QDA,3
+2,flavanoids + color_intensity,150,3,QDA,3
+2,flavanoids + color_intensity,151,3,QDA,3
+2,flavanoids + color_intensity,152,3,QDA,3
+2,flavanoids + color_intensity,153,3,QDA,3
+2,flavanoids + color_intensity,154,3,QDA,3
+2,flavanoids + color_intensity,155,3,QDA,3
+2,flavanoids + color_intensity,156,3,QDA,3
+2,flavanoids + color_intensity,157,3,QDA,3
+2,flavanoids + color_intensity,158,3,QDA,3
+2,flavanoids + color_intensity,159,3,QDA,3
+2,flavanoids + color_intensity,160,3,QDA,3
+2,flavanoids + color_intensity,161,3,QDA,3
+2,flavanoids + color_intensity,162,3,QDA,3
+2,flavanoids + color_intensity,163,3,QDA,3
+2,flavanoids + color_intensity,164,3,QDA,3
+2,flavanoids + color_intensity,165,3,QDA,3
+2,flavanoids + color_intensity,166,3,QDA,3
+2,flavanoids + color_intensity,167,3,QDA,3
+2,flavanoids + color_intensity,168,3,QDA,3
+2,flavanoids + color_intensity,169,3,QDA,3
+2,flavanoids + color_intensity,170,3,QDA,3
+2,flavanoids + color_intensity,171,3,QDA,3
+2,flavanoids + color_intensity,172,3,QDA,3
+2,flavanoids + color_intensity,173,3,QDA,3
+2,flavanoids + color_intensity,174,3,QDA,3
+2,flavanoids + color_intensity,175,3,QDA,3
+2,flavanoids + color_intensity,176,3,QDA,3
+2,flavanoids + color_intensity,177,3,QDA,3
+2,flavanoids + color_intensity,178,3,QDA,3
+3,alcohol + flavanoids + hue,1,1,QDA,1
+3,alcohol + flavanoids + hue,2,1,QDA,1
+3,alcohol + flavanoids + hue,3,1,QDA,1
+3,alcohol + flavanoids + hue,4,1,QDA,1
+3,alcohol + flavanoids + hue,5,1,QDA,1
+3,alcohol + flavanoids + hue,6,1,QDA,1
+3,alcohol + flavanoids + hue,7,1,QDA,1
+3,alcohol + flavanoids + hue,8,1,QDA,1
+3,alcohol + flavanoids + hue,9,1,QDA,1
+3,alcohol + flavanoids + hue,10,1,QDA,1
+3,alcohol + flavanoids + hue,11,1,QDA,1
+3,alcohol + flavanoids + hue,12,1,QDA,1
+3,alcohol + flavanoids + hue,13,1,QDA,1
+3,alcohol + flavanoids + hue,14,1,QDA,1
+3,alcohol + flavanoids + hue,15,1,QDA,1
+3,alcohol + flavanoids + hue,16,1,QDA,1
+3,alcohol + flavanoids + hue,17,1,QDA,1
+3,alcohol + flavanoids + hue,18,1,QDA,1
+3,alcohol + flavanoids + hue,19,1,QDA,1
+3,alcohol + flavanoids + hue,20,1,QDA,1
+3,alcohol + flavanoids + hue,21,1,QDA,1
+3,alcohol + flavanoids + hue,22,1,QDA,1
+3,alcohol + flavanoids + hue,23,1,QDA,1
+3,alcohol + flavanoids + hue,24,1,QDA,2
+3,alcohol + flavanoids + hue,25,1,QDA,1
+3,alcohol + flavanoids + hue,26,1,QDA,1
+3,alcohol + flavanoids + hue,27,1,QDA,1
+3,alcohol + flavanoids + hue,28,1,QDA,1
+3,alcohol + flavanoids + hue,29,1,QDA,1
+3,alcohol + flavanoids + hue,30,1,QDA,1
+3,alcohol + flavanoids + hue,31,1,QDA,1
+3,alcohol + flavanoids + hue,32,1,QDA,1
+3,alcohol + flavanoids + hue,33,1,QDA,1
+3,alcohol + flavanoids + hue,34,1,QDA,1
+3,alcohol + flavanoids + hue,35,1,QDA,1
+3,alcohol + flavanoids + hue,36,1,QDA,1
+3,alcohol + flavanoids + hue,37,1,QDA,1
+3,alcohol + flavanoids + hue,38,1,QDA,1
+3,alcohol + flavanoids + hue,39,1,QDA,1
+3,alcohol + flavanoids + hue,40,1,QDA,1
+3,alcohol + flavanoids + hue,41,1,QDA,1
+3,alcohol + flavanoids + hue,42,1,QDA,1
+3,alcohol + flavanoids + hue,43,1,QDA,1
+3,alcohol + flavanoids + hue,44,1,QDA,1
+3,alcohol + flavanoids + hue,45,1,QDA,1
+3,alcohol + flavanoids + hue,46,1,QDA,1
+3,alcohol + flavanoids + hue,47,1,QDA,1
+3,alcohol + flavanoids + hue,48,1,QDA,1
+3,alcohol + flavanoids + hue,49,1,QDA,1
+3,alcohol + flavanoids + hue,50,1,QDA,1
+3,alcohol + flavanoids + hue,51,1,QDA,1
+3,alcohol + flavanoids + hue,52,1,QDA,1
+3,alcohol + flavanoids + hue,53,1,QDA,1
+3,alcohol + flavanoids + hue,54,1,QDA,1
+3,alcohol + flavanoids + hue,55,1,QDA,1
+3,alcohol + flavanoids + hue,56,1,QDA,1
+3,alcohol + flavanoids + hue,57,1,QDA,1
+3,alcohol + flavanoids + hue,58,1,QDA,1
+3,alcohol + flavanoids + hue,59,1,QDA,1
+3,alcohol + flavanoids + hue,60,2,QDA,2
+3,alcohol + flavanoids + hue,61,2,QDA,2
+3,alcohol + flavanoids + hue,62,2,QDA,2
+3,alcohol + flavanoids + hue,63,2,QDA,2
+3,alcohol + flavanoids + hue,64,2,QDA,2
+3,alcohol + flavanoids + hue,65,2,QDA,2
+3,alcohol + flavanoids + hue,66,2,QDA,2
+3,alcohol + flavanoids + hue,67,2,QDA,1
+3,alcohol + flavanoids + hue,68,2,QDA,2
+3,alcohol + flavanoids + hue,69,2,QDA,2
+3,alcohol + flavanoids + hue,70,2,QDA,2
+3,alcohol + flavanoids + hue,71,2,QDA,2
+3,alcohol + flavanoids + hue,72,2,QDA,1
+3,alcohol + flavanoids + hue,73,2,QDA,2
+3,alcohol + flavanoids + hue,74,2,QDA,2
+3,alcohol + flavanoids + hue,75,2,QDA,2
+3,alcohol + flavanoids + hue,76,2,QDA,2
+3,alcohol + flavanoids + hue,77,2,QDA,2
+3,alcohol + flavanoids + hue,78,2,QDA,2
+3,alcohol + flavanoids + hue,79,2,QDA,2
+3,alcohol + flavanoids + hue,80,2,QDA,2
+3,alcohol + flavanoids + hue,81,2,QDA,2
+3,alcohol + flavanoids + hue,82,2,QDA,2
+3,alcohol + flavanoids + hue,83,2,QDA,2
+3,alcohol + flavanoids + hue,84,2,QDA,2
+3,alcohol + flavanoids + hue,85,2,QDA,2
+3,alcohol + flavanoids + hue,86,2,QDA,2
+3,alcohol + flavanoids + hue,87,2,QDA,2
+3,alcohol + flavanoids + hue,88,2,QDA,2
+3,alcohol + flavanoids + hue,89,2,QDA,2
+3,alcohol + flavanoids + hue,90,2,QDA,2
+3,alcohol + flavanoids + hue,91,2,QDA,2
+3,alcohol + flavanoids + hue,92,2,QDA,2
+3,alcohol + flavanoids + hue,93,2,QDA,2
+3,alcohol + flavanoids + hue,94,2,QDA,2
+3,alcohol + flavanoids + hue,95,2,QDA,2
+3,alcohol + flavanoids + hue,96,2,QDA,2
+3,alcohol + flavanoids + hue,97,2,QDA,2
+3,alcohol + flavanoids + hue,98,2,QDA,2
+3,alcohol + flavanoids + hue,99,2,QDA,2
+3,alcohol + flavanoids + hue,100,2,QDA,2
+3,alcohol + flavanoids + hue,101,2,QDA,2
+3,alcohol + flavanoids + hue,102,2,QDA,2
+3,alcohol + flavanoids + hue,103,2,QDA,2
+3,alcohol + flavanoids + hue,104,2,QDA,2
+3,alcohol + flavanoids + hue,105,2,QDA,2
+3,alcohol + flavanoids + hue,106,2,QDA,2
+3,alcohol + flavanoids + hue,107,2,QDA,2
+3,alcohol + flavanoids + hue,108,2,QDA,2
+3,alcohol + flavanoids + hue,109,2,QDA,2
+3,alcohol + flavanoids + hue,110,2,QDA,2
+3,alcohol + flavanoids + hue,111,2,QDA,2
+3,alcohol + flavanoids + hue,112,2,QDA,2
+3,alcohol + flavanoids + hue,113,2,QDA,2
+3,alcohol + flavanoids + hue,114,2,QDA,2
+3,alcohol + flavanoids + hue,115,2,QDA,2
+3,alcohol + flavanoids + hue,116,2,QDA,2
+3,alcohol + flavanoids + hue,117,2,QDA,2
+3,alcohol + flavanoids + hue,118,2,QDA,2
+3,alcohol + flavanoids + hue,119,2,QDA,3
+3,alcohol + flavanoids + hue,120,2,QDA,2
+3,alcohol + flavanoids + hue,121,2,QDA,2
+3,alcohol + flavanoids + hue,122,2,QDA,2
+3,alcohol + flavanoids + hue,123,2,QDA,2
+3,alcohol + flavanoids + hue,124,2,QDA,2
+3,alcohol + flavanoids + hue,125,2,QDA,2
+3,alcohol + flavanoids + hue,126,2,QDA,2
+3,alcohol + flavanoids + hue,127,2,QDA,2
+3,alcohol + flavanoids + hue,128,2,QDA,2
+3,alcohol + flavanoids + hue,129,2,QDA,2
+3,alcohol + flavanoids + hue,130,2,QDA,2
+3,alcohol + flavanoids + hue,131,3,QDA,3
+3,alcohol + flavanoids + hue,132,3,QDA,3
+3,alcohol + flavanoids + hue,133,3,QDA,3
+3,alcohol + flavanoids + hue,134,3,QDA,3
+3,alcohol + flavanoids + hue,135,3,QDA,3
+3,alcohol + flavanoids + hue,136,3,QDA,3
+3,alcohol + flavanoids + hue,137,3,QDA,3
+3,alcohol + flavanoids + hue,138,3,QDA,3
+3,alcohol + flavanoids + hue,139,3,QDA,3
+3,alcohol + flavanoids + hue,140,3,QDA,3
+3,alcohol + flavanoids + hue,141,3,QDA,3
+3,alcohol + flavanoids + hue,142,3,QDA,3
+3,alcohol + flavanoids + hue,143,3,QDA,3
+3,alcohol + flavanoids + hue,144,3,QDA,3
+3,alcohol + flavanoids + hue,145,3,QDA,3
+3,alcohol + flavanoids + hue,146,3,QDA,3
+3,alcohol + flavanoids + hue,147,3,QDA,3
+3,alcohol + flavanoids + hue,148,3,QDA,3
+3,alcohol + flavanoids + hue,149,3,QDA,3
+3,alcohol + flavanoids + hue,150,3,QDA,3
+3,alcohol + flavanoids + hue,151,3,QDA,3
+3,alcohol + flavanoids + hue,152,3,QDA,3
+3,alcohol + flavanoids + hue,153,3,QDA,3
+3,alcohol + flavanoids + hue,154,3,QDA,3
+3,alcohol + flavanoids + hue,155,3,QDA,3
+3,alcohol + flavanoids + hue,156,3,QDA,3
+3,alcohol + flavanoids + hue,157,3,QDA,3
+3,alcohol + flavanoids + hue,158,3,QDA,3
+3,alcohol + flavanoids + hue,159,3,QDA,3
+3,alcohol + flavanoids + hue,160,3,QDA,3
+3,alcohol + flavanoids + hue,161,3,QDA,3
+3,alcohol + flavanoids + hue,162,3,QDA,3
+3,alcohol + flavanoids + hue,163,3,QDA,3
+3,alcohol + flavanoids + hue,164,3,QDA,3
+3,alcohol + flavanoids + hue,165,3,QDA,3
+3,alcohol + flavanoids + hue,166,3,QDA,3
+3,alcohol + flavanoids + hue,167,3,QDA,3
+3,alcohol + flavanoids + hue,168,3,QDA,3
+3,alcohol + flavanoids + hue,169,3,QDA,3
+3,alcohol + flavanoids + hue,170,3,QDA,3
+3,alcohol + flavanoids + hue,171,3,QDA,3
+3,alcohol + flavanoids + hue,172,3,QDA,3
+3,alcohol + flavanoids + hue,173,3,QDA,3
+3,alcohol + flavanoids + hue,174,3,QDA,3
+3,alcohol + flavanoids + hue,175,3,QDA,3
+3,alcohol + flavanoids + hue,176,3,QDA,3
+3,alcohol + flavanoids + hue,177,3,QDA,3
+3,alcohol + flavanoids + hue,178,3,QDA,3
+4,alcohol + flavanoids + hue + proline,1,1,QDA,1
+4,alcohol + flavanoids + hue + proline,2,1,QDA,1
+4,alcohol + flavanoids + hue + proline,3,1,QDA,1
+4,alcohol + flavanoids + hue + proline,4,1,QDA,1
+4,alcohol + flavanoids + hue + proline,5,1,QDA,1
+4,alcohol + flavanoids + hue + proline,6,1,QDA,1
+4,alcohol + flavanoids + hue + proline,7,1,QDA,1
+4,alcohol + flavanoids + hue + proline,8,1,QDA,1
+4,alcohol + flavanoids + hue + proline,9,1,QDA,1
+4,alcohol + flavanoids + hue + proline,10,1,QDA,1
+4,alcohol + flavanoids + hue + proline,11,1,QDA,1
+4,alcohol + flavanoids + hue + proline,12,1,QDA,1
+4,alcohol + flavanoids + hue + proline,13,1,QDA,1
+4,alcohol + flavanoids + hue + proline,14,1,QDA,1
+4,alcohol + flavanoids + hue + proline,15,1,QDA,1
+4,alcohol + flavanoids + hue + proline,16,1,QDA,1
+4,alcohol + flavanoids + hue + proline,17,1,QDA,1
+4,alcohol + flavanoids + hue + proline,18,1,QDA,1
+4,alcohol + flavanoids + hue + proline,19,1,QDA,1
+4,alcohol + flavanoids + hue + proline,20,1,QDA,1
+4,alcohol + flavanoids + hue + proline,21,1,QDA,1
+4,alcohol + flavanoids + hue + proline,22,1,QDA,1
+4,alcohol + flavanoids + hue + proline,23,1,QDA,1
+4,alcohol + flavanoids + hue + proline,24,1,QDA,1
+4,alcohol + flavanoids + hue + proline,25,1,QDA,1
+4,alcohol + flavanoids + hue + proline,26,1,QDA,1
+4,alcohol + flavanoids + hue + proline,27,1,QDA,1
+4,alcohol + flavanoids + hue + proline,28,1,QDA,1
+4,alcohol + flavanoids + hue + proline,29,1,QDA,1
+4,alcohol + flavanoids + hue + proline,30,1,QDA,1
+4,alcohol + flavanoids + hue + proline,31,1,QDA,1
+4,alcohol + flavanoids + hue + proline,32,1,QDA,1
+4,alcohol + flavanoids + hue + proline,33,1,QDA,1
+4,alcohol + flavanoids + hue + proline,34,1,QDA,1
+4,alcohol + flavanoids + hue + proline,35,1,QDA,1
+4,alcohol + flavanoids + hue + proline,36,1,QDA,1
+4,alcohol + flavanoids + hue + proline,37,1,QDA,1
+4,alcohol + flavanoids + hue + proline,38,1,QDA,1
+4,alcohol + flavanoids + hue + proline,39,1,QDA,1
+4,alcohol + flavanoids + hue + proline,40,1,QDA,1
+4,alcohol + flavanoids + hue + proline,41,1,QDA,1
+4,alcohol + flavanoids + hue + proline,42,1,QDA,1
+4,alcohol + flavanoids + hue + proline,43,1,QDA,1
+4,alcohol + flavanoids + hue + proline,44,1,QDA,1
+4,alcohol + flavanoids + hue + proline,45,1,QDA,1
+4,alcohol + flavanoids + hue + proline,46,1,QDA,1
+4,alcohol + flavanoids + hue + proline,47,1,QDA,1
+4,alcohol + flavanoids + hue + proline,48,1,QDA,1
+4,alcohol + flavanoids + hue + proline,49,1,QDA,1
+4,alcohol + flavanoids + hue + proline,50,1,QDA,1
+4,alcohol + flavanoids + hue + proline,51,1,QDA,1
+4,alcohol + flavanoids + hue + proline,52,1,QDA,1
+4,alcohol + flavanoids + hue + proline,53,1,QDA,1
+4,alcohol + flavanoids + hue + proline,54,1,QDA,1
+4,alcohol + flavanoids + hue + proline,55,1,QDA,1
+4,alcohol + flavanoids + hue + proline,56,1,QDA,1
+4,alcohol + flavanoids + hue + proline,57,1,QDA,1
+4,alcohol + flavanoids + hue + proline,58,1,QDA,1
+4,alcohol + flavanoids + hue + proline,59,1,QDA,1
+4,alcohol + flavanoids + hue + proline,60,2,QDA,2
+4,alcohol + flavanoids + hue + proline,61,2,QDA,2
+4,alcohol + flavanoids + hue + proline,62,2,QDA,2
+4,alcohol + flavanoids + hue + proline,63,2,QDA,2
+4,alcohol + flavanoids + hue + proline,64,2,QDA,2
+4,alcohol + flavanoids + hue + proline,65,2,QDA,2
+4,alcohol + flavanoids + hue + proline,66,2,QDA,2
+4,alcohol + flavanoids + hue + proline,67,2,QDA,2
+4,alcohol + flavanoids + hue + proline,68,2,QDA,2
+4,alcohol + flavanoids + hue + proline,69,2,QDA,2
+4,alcohol + flavanoids + hue + proline,70,2,QDA,2
+4,alcohol + flavanoids + hue + proline,71,2,QDA,2
+4,alcohol + flavanoids + hue + proline,72,2,QDA,2
+4,alcohol + flavanoids + hue + proline,73,2,QDA,2
+4,alcohol + flavanoids + hue + proline,74,2,QDA,1
+4,alcohol + flavanoids + hue + proline,75,2,QDA,2
+4,alcohol + flavanoids + hue + proline,76,2,QDA,2
+4,alcohol + flavanoids + hue + proline,77,2,QDA,2
+4,alcohol + flavanoids + hue + proline,78,2,QDA,2
+4,alcohol + flavanoids + hue + proline,79,2,QDA,2
+4,alcohol + flavanoids + hue + proline,80,2,QDA,2
+4,alcohol + flavanoids + hue + proline,81,2,QDA,2
+4,alcohol + flavanoids + hue + proline,82,2,QDA,2
+4,alcohol + flavanoids + hue + proline,83,2,QDA,2
+4,alcohol + flavanoids + hue + proline,84,2,QDA,2
+4,alcohol + flavanoids + hue + proline,85,2,QDA,2
+4,alcohol + flavanoids + hue + proline,86,2,QDA,2
+4,alcohol + flavanoids + hue + proline,87,2,QDA,2
+4,alcohol + flavanoids + hue + proline,88,2,QDA,2
+4,alcohol + flavanoids + hue + proline,89,2,QDA,2
+4,alcohol + flavanoids + hue + proline,90,2,QDA,2
+4,alcohol + flavanoids + hue + proline,91,2,QDA,2
+4,alcohol + flavanoids + hue + proline,92,2,QDA,2
+4,alcohol + flavanoids + hue + proline,93,2,QDA,2
+4,alcohol + flavanoids + hue + proline,94,2,QDA,2
+4,alcohol + flavanoids + hue + proline,95,2,QDA,2
+4,alcohol + flavanoids + hue + proline,96,2,QDA,1
+4,alcohol + flavanoids + hue + proline,97,2,QDA,2
+4,alcohol + flavanoids + hue + proline,98,2,QDA,2
+4,alcohol + flavanoids + hue + proline,99,2,QDA,2
+4,alcohol + flavanoids + hue + proline,100,2,QDA,2
+4,alcohol + flavanoids + hue + proline,101,2,QDA,2
+4,alcohol + flavanoids + hue + proline,102,2,QDA,2
+4,alcohol + flavanoids + hue + proline,103,2,QDA,2
+4,alcohol + flavanoids + hue + proline,104,2,QDA,2
+4,alcohol + flavanoids + hue + proline,105,2,QDA,2
+4,alcohol + flavanoids + hue + proline,106,2,QDA,2
+4,alcohol + flavanoids + hue + proline,107,2,QDA,2
+4,alcohol + flavanoids + hue + proline,108,2,QDA,2
+4,alcohol + flavanoids + hue + proline,109,2,QDA,2
+4,alcohol + flavanoids + hue + proline,110,2,QDA,2
+4,alcohol + flavanoids + hue + proline,111,2,QDA,2
+4,alcohol + flavanoids + hue + proline,112,2,QDA,2
+4,alcohol + flavanoids + hue + proline,113,2,QDA,2
+4,alcohol + flavanoids + hue + proline,114,2,QDA,2
+4,alcohol + flavanoids + hue + proline,115,2,QDA,2
+4,alcohol + flavanoids + hue + proline,116,2,QDA,2
+4,alcohol + flavanoids + hue + proline,117,2,QDA,2
+4,alcohol + flavanoids + hue + proline,118,2,QDA,2
+4,alcohol + flavanoids + hue + proline,119,2,QDA,3
+4,alcohol + flavanoids + hue + proline,120,2,QDA,2
+4,alcohol + flavanoids + hue + proline,121,2,QDA,2
+4,alcohol + flavanoids + hue + proline,122,2,QDA,2
+4,alcohol + flavanoids + hue + proline,123,2,QDA,2
+4,alcohol + flavanoids + hue + proline,124,2,QDA,2
+4,alcohol + flavanoids + hue + proline,125,2,QDA,2
+4,alcohol + flavanoids + hue + proline,126,2,QDA,2
+4,alcohol + flavanoids + hue + proline,127,2,QDA,2
+4,alcohol + flavanoids + hue + proline,128,2,QDA,2
+4,alcohol + flavanoids + hue + proline,129,2,QDA,2
+4,alcohol + flavanoids + hue + proline,130,2,QDA,2
+4,alcohol + flavanoids + hue + proline,131,3,QDA,3
+4,alcohol + flavanoids + hue + proline,132,3,QDA,3
+4,alcohol + flavanoids + hue + proline,133,3,QDA,3
+4,alcohol + flavanoids + hue + proline,134,3,QDA,3
+4,alcohol + flavanoids + hue + proline,135,3,QDA,3
+4,alcohol + flavanoids + hue + proline,136,3,QDA,3
+4,alcohol + flavanoids + hue + proline,137,3,QDA,3
+4,alcohol + flavanoids + hue + proline,138,3,QDA,3
+4,alcohol + flavanoids + hue + proline,139,3,QDA,3
+4,alcohol + flavanoids + hue + proline,140,3,QDA,3
+4,alcohol + flavanoids + hue + proline,141,3,QDA,3
+4,alcohol + flavanoids + hue + proline,142,3,QDA,3
+4,alcohol + flavanoids + hue + proline,143,3,QDA,3
+4,alcohol + flavanoids + hue + proline,144,3,QDA,3
+4,alcohol + flavanoids + hue + proline,145,3,QDA,3
+4,alcohol + flavanoids + hue + proline,146,3,QDA,3
+4,alcohol + flavanoids + hue + proline,147,3,QDA,3
+4,alcohol + flavanoids + hue + proline,148,3,QDA,3
+4,alcohol + flavanoids + hue + proline,149,3,QDA,3
+4,alcohol + flavanoids + hue + proline,150,3,QDA,3
+4,alcohol + flavanoids + hue + proline,151,3,QDA,3
+4,alcohol + flavanoids + hue + proline,152,3,QDA,3
+4,alcohol + flavanoids + hue + proline,153,3,QDA,3
+4,alcohol + flavanoids + hue + proline,154,3,QDA,3
+4,alcohol + flavanoids + hue + proline,155,3,QDA,3
+4,alcohol + flavanoids + hue + proline,156,3,QDA,3
+4,alcohol + flavanoids + hue + proline,157,3,QDA,3
+4,alcohol + flavanoids + hue + proline,158,3,QDA,3
+4,alcohol + flavanoids + hue + proline,159,3,QDA,3
+4,alcohol + flavanoids + hue + proline,160,3,QDA,3
+4,alcohol + flavanoids + hue + proline,161,3,QDA,3
+4,alcohol + flavanoids + hue + proline,162,3,QDA,3
+4,alcohol + flavanoids + hue + proline,163,3,QDA,3
+4,alcohol + flavanoids + hue + proline,164,3,QDA,3
+4,alcohol + flavanoids + hue + proline,165,3,QDA,3
+4,alcohol + flavanoids + hue + proline,166,3,QDA,3
+4,alcohol + flavanoids + hue + proline,167,3,QDA,3
+4,alcohol + flavanoids + hue + proline,168,3,QDA,3
+4,alcohol + flavanoids + hue + proline,169,3,QDA,3
+4,alcohol + flavanoids + hue + proline,170,3,QDA,3
+4,alcohol + flavanoids + hue + proline,171,3,QDA,3
+4,alcohol + flavanoids + hue + proline,172,3,QDA,3
+4,alcohol + flavanoids + hue + proline,173,3,QDA,3
+4,alcohol + flavanoids + hue + proline,174,3,QDA,3
+4,alcohol + flavanoids + hue + proline,175,3,QDA,3
+4,alcohol + flavanoids + hue + proline,176,3,QDA,3
+4,alcohol + flavanoids + hue + proline,177,3,QDA,3
+4,alcohol + flavanoids + hue + proline,178,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,1,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,2,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,3,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,4,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,5,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,6,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,7,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,8,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,9,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,10,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,11,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,12,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,13,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,14,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,15,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,16,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,17,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,18,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,19,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,20,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,21,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,22,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,23,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,24,1,QDA,2
+4,alcohol + magnesium + flavanoids + hue,25,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,26,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,27,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,28,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,29,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,30,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,31,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,32,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,33,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,34,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,35,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,36,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,37,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,38,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,39,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,40,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,41,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,42,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,43,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,44,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,45,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,46,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,47,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,48,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,49,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,50,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,51,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,52,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,53,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,54,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,55,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,56,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,57,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,58,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,59,1,QDA,1
+4,alcohol + magnesium + flavanoids + hue,60,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,61,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,62,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,63,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,64,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,65,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,66,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,67,2,QDA,1
+4,alcohol + magnesium + flavanoids + hue,68,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,69,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,70,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,71,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,72,2,QDA,1
+4,alcohol + magnesium + flavanoids + hue,73,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,74,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,75,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,76,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,77,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,78,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,79,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,80,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,81,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,82,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,83,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,84,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,85,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,86,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,87,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,88,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,89,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,90,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,91,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,92,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,93,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,94,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,95,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,96,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,97,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,98,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,99,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,100,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,101,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,102,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,103,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,104,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,105,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,106,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,107,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,108,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,109,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,110,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,111,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,112,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,113,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,114,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,115,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,116,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,117,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,118,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,119,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,120,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,121,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,122,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,123,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,124,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,125,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,126,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,127,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,128,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,129,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,130,2,QDA,2
+4,alcohol + magnesium + flavanoids + hue,131,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,132,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,133,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,134,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,135,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,136,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,137,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,138,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,139,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,140,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,141,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,142,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,143,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,144,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,145,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,146,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,147,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,148,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,149,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,150,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,151,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,152,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,153,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,154,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,155,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,156,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,157,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,158,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,159,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,160,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,161,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,162,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,163,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,164,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,165,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,166,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,167,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,168,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,169,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,170,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,171,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,172,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,173,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,174,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,175,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,176,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,177,3,QDA,3
+4,alcohol + magnesium + flavanoids + hue,178,3,QDA,3
+4,magnesium + flavanoids + hue + proline,1,1,QDA,1
+4,magnesium + flavanoids + hue + proline,2,1,QDA,1
+4,magnesium + flavanoids + hue + proline,3,1,QDA,1
+4,magnesium + flavanoids + hue + proline,4,1,QDA,1
+4,magnesium + flavanoids + hue + proline,5,1,QDA,1
+4,magnesium + flavanoids + hue + proline,6,1,QDA,1
+4,magnesium + flavanoids + hue + proline,7,1,QDA,1
+4,magnesium + flavanoids + hue + proline,8,1,QDA,1
+4,magnesium + flavanoids + hue + proline,9,1,QDA,1
+4,magnesium + flavanoids + hue + proline,10,1,QDA,1
+4,magnesium + flavanoids + hue + proline,11,1,QDA,1
+4,magnesium + flavanoids + hue + proline,12,1,QDA,1
+4,magnesium + flavanoids + hue + proline,13,1,QDA,1
+4,magnesium + flavanoids + hue + proline,14,1,QDA,1
+4,magnesium + flavanoids + hue + proline,15,1,QDA,1
+4,magnesium + flavanoids + hue + proline,16,1,QDA,1
+4,magnesium + flavanoids + hue + proline,17,1,QDA,1
+4,magnesium + flavanoids + hue + proline,18,1,QDA,1
+4,magnesium + flavanoids + hue + proline,19,1,QDA,1
+4,magnesium + flavanoids + hue + proline,20,1,QDA,1
+4,magnesium + flavanoids + hue + proline,21,1,QDA,1
+4,magnesium + flavanoids + hue + proline,22,1,QDA,1
+4,magnesium + flavanoids + hue + proline,23,1,QDA,1
+4,magnesium + flavanoids + hue + proline,24,1,QDA,1
+4,magnesium + flavanoids + hue + proline,25,1,QDA,1
+4,magnesium + flavanoids + hue + proline,26,1,QDA,1
+4,magnesium + flavanoids + hue + proline,27,1,QDA,1
+4,magnesium + flavanoids + hue + proline,28,1,QDA,1
+4,magnesium + flavanoids + hue + proline,29,1,QDA,1
+4,magnesium + flavanoids + hue + proline,30,1,QDA,1
+4,magnesium + flavanoids + hue + proline,31,1,QDA,1
+4,magnesium + flavanoids + hue + proline,32,1,QDA,1
+4,magnesium + flavanoids + hue + proline,33,1,QDA,1
+4,magnesium + flavanoids + hue + proline,34,1,QDA,1
+4,magnesium + flavanoids + hue + proline,35,1,QDA,1
+4,magnesium + flavanoids + hue + proline,36,1,QDA,1
+4,magnesium + flavanoids + hue + proline,37,1,QDA,1
+4,magnesium + flavanoids + hue + proline,38,1,QDA,1
+4,magnesium + flavanoids + hue + proline,39,1,QDA,1
+4,magnesium + flavanoids + hue + proline,40,1,QDA,1
+4,magnesium + flavanoids + hue + proline,41,1,QDA,1
+4,magnesium + flavanoids + hue + proline,42,1,QDA,1
+4,magnesium + flavanoids + hue + proline,43,1,QDA,1
+4,magnesium + flavanoids + hue + proline,44,1,QDA,2
+4,magnesium + flavanoids + hue + proline,45,1,QDA,1
+4,magnesium + flavanoids + hue + proline,46,1,QDA,1
+4,magnesium + flavanoids + hue + proline,47,1,QDA,1
+4,magnesium + flavanoids + hue + proline,48,1,QDA,1
+4,magnesium + flavanoids + hue + proline,49,1,QDA,1
+4,magnesium + flavanoids + hue + proline,50,1,QDA,1
+4,magnesium + flavanoids + hue + proline,51,1,QDA,1
+4,magnesium + flavanoids + hue + proline,52,1,QDA,1
+4,magnesium + flavanoids + hue + proline,53,1,QDA,1
+4,magnesium + flavanoids + hue + proline,54,1,QDA,1
+4,magnesium + flavanoids + hue + proline,55,1,QDA,1
+4,magnesium + flavanoids + hue + proline,56,1,QDA,1
+4,magnesium + flavanoids + hue + proline,57,1,QDA,1
+4,magnesium + flavanoids + hue + proline,58,1,QDA,1
+4,magnesium + flavanoids + hue + proline,59,1,QDA,1
+4,magnesium + flavanoids + hue + proline,60,2,QDA,2
+4,magnesium + flavanoids + hue + proline,61,2,QDA,2
+4,magnesium + flavanoids + hue + proline,62,2,QDA,2
+4,magnesium + flavanoids + hue + proline,63,2,QDA,2
+4,magnesium + flavanoids + hue + proline,64,2,QDA,2
+4,magnesium + flavanoids + hue + proline,65,2,QDA,2
+4,magnesium + flavanoids + hue + proline,66,2,QDA,2
+4,magnesium + flavanoids + hue + proline,67,2,QDA,2
+4,magnesium + flavanoids + hue + proline,68,2,QDA,2
+4,magnesium + flavanoids + hue + proline,69,2,QDA,2
+4,magnesium + flavanoids + hue + proline,70,2,QDA,2
+4,magnesium + flavanoids + hue + proline,71,2,QDA,2
+4,magnesium + flavanoids + hue + proline,72,2,QDA,2
+4,magnesium + flavanoids + hue + proline,73,2,QDA,2
+4,magnesium + flavanoids + hue + proline,74,2,QDA,1
+4,magnesium + flavanoids + hue + proline,75,2,QDA,1
+4,magnesium + flavanoids + hue + proline,76,2,QDA,2
+4,magnesium + flavanoids + hue + proline,77,2,QDA,2
+4,magnesium + flavanoids + hue + proline,78,2,QDA,2
+4,magnesium + flavanoids + hue + proline,79,2,QDA,2
+4,magnesium + flavanoids + hue + proline,80,2,QDA,2
+4,magnesium + flavanoids + hue + proline,81,2,QDA,2
+4,magnesium + flavanoids + hue + proline,82,2,QDA,2
+4,magnesium + flavanoids + hue + proline,83,2,QDA,2
+4,magnesium + flavanoids + hue + proline,84,2,QDA,2
+4,magnesium + flavanoids + hue + proline,85,2,QDA,2
+4,magnesium + flavanoids + hue + proline,86,2,QDA,2
+4,magnesium + flavanoids + hue + proline,87,2,QDA,2
+4,magnesium + flavanoids + hue + proline,88,2,QDA,2
+4,magnesium + flavanoids + hue + proline,89,2,QDA,2
+4,magnesium + flavanoids + hue + proline,90,2,QDA,2
+4,magnesium + flavanoids + hue + proline,91,2,QDA,2
+4,magnesium + flavanoids + hue + proline,92,2,QDA,2
+4,magnesium + flavanoids + hue + proline,93,2,QDA,2
+4,magnesium + flavanoids + hue + proline,94,2,QDA,2
+4,magnesium + flavanoids + hue + proline,95,2,QDA,2
+4,magnesium + flavanoids + hue + proline,96,2,QDA,2
+4,magnesium + flavanoids + hue + proline,97,2,QDA,2
+4,magnesium + flavanoids + hue + proline,98,2,QDA,2
+4,magnesium + flavanoids + hue + proline,99,2,QDA,2
+4,magnesium + flavanoids + hue + proline,100,2,QDA,2
+4,magnesium + flavanoids + hue + proline,101,2,QDA,2
+4,magnesium + flavanoids + hue + proline,102,2,QDA,2
+4,magnesium + flavanoids + hue + proline,103,2,QDA,2
+4,magnesium + flavanoids + hue + proline,104,2,QDA,2
+4,magnesium + flavanoids + hue + proline,105,2,QDA,2
+4,magnesium + flavanoids + hue + proline,106,2,QDA,2
+4,magnesium + flavanoids + hue + proline,107,2,QDA,2
+4,magnesium + flavanoids + hue + proline,108,2,QDA,2
+4,magnesium + flavanoids + hue + proline,109,2,QDA,2
+4,magnesium + flavanoids + hue + proline,110,2,QDA,2
+4,magnesium + flavanoids + hue + proline,111,2,QDA,2
+4,magnesium + flavanoids + hue + proline,112,2,QDA,2
+4,magnesium + flavanoids + hue + proline,113,2,QDA,2
+4,magnesium + flavanoids + hue + proline,114,2,QDA,2
+4,magnesium + flavanoids + hue + proline,115,2,QDA,2
+4,magnesium + flavanoids + hue + proline,116,2,QDA,2
+4,magnesium + flavanoids + hue + proline,117,2,QDA,2
+4,magnesium + flavanoids + hue + proline,118,2,QDA,2
+4,magnesium + flavanoids + hue + proline,119,2,QDA,2
+4,magnesium + flavanoids + hue + proline,120,2,QDA,2
+4,magnesium + flavanoids + hue + proline,121,2,QDA,2
+4,magnesium + flavanoids + hue + proline,122,2,QDA,2
+4,magnesium + flavanoids + hue + proline,123,2,QDA,2
+4,magnesium + flavanoids + hue + proline,124,2,QDA,2
+4,magnesium + flavanoids + hue + proline,125,2,QDA,2
+4,magnesium + flavanoids + hue + proline,126,2,QDA,2
+4,magnesium + flavanoids + hue + proline,127,2,QDA,2
+4,magnesium + flavanoids + hue + proline,128,2,QDA,2
+4,magnesium + flavanoids + hue + proline,129,2,QDA,2
+4,magnesium + flavanoids + hue + proline,130,2,QDA,2
+4,magnesium + flavanoids + hue + proline,131,3,QDA,3
+4,magnesium + flavanoids + hue + proline,132,3,QDA,3
+4,magnesium + flavanoids + hue + proline,133,3,QDA,3
+4,magnesium + flavanoids + hue + proline,134,3,QDA,3
+4,magnesium + flavanoids + hue + proline,135,3,QDA,3
+4,magnesium + flavanoids + hue + proline,136,3,QDA,3
+4,magnesium + flavanoids + hue + proline,137,3,QDA,3
+4,magnesium + flavanoids + hue + proline,138,3,QDA,3
+4,magnesium + flavanoids + hue + proline,139,3,QDA,3
+4,magnesium + flavanoids + hue + proline,140,3,QDA,3
+4,magnesium + flavanoids + hue + proline,141,3,QDA,3
+4,magnesium + flavanoids + hue + proline,142,3,QDA,3
+4,magnesium + flavanoids + hue + proline,143,3,QDA,3
+4,magnesium + flavanoids + hue + proline,144,3,QDA,3
+4,magnesium + flavanoids + hue + proline,145,3,QDA,3
+4,magnesium + flavanoids + hue + proline,146,3,QDA,3
+4,magnesium + flavanoids + hue + proline,147,3,QDA,3
+4,magnesium + flavanoids + hue + proline,148,3,QDA,3
+4,magnesium + flavanoids + hue + proline,149,3,QDA,3
+4,magnesium + flavanoids + hue + proline,150,3,QDA,3
+4,magnesium + flavanoids + hue + proline,151,3,QDA,3
+4,magnesium + flavanoids + hue + proline,152,3,QDA,3
+4,magnesium + flavanoids + hue + proline,153,3,QDA,3
+4,magnesium + flavanoids + hue + proline,154,3,QDA,3
+4,magnesium + flavanoids + hue + proline,155,3,QDA,3
+4,magnesium + flavanoids + hue + proline,156,3,QDA,3
+4,magnesium + flavanoids + hue + proline,157,3,QDA,3
+4,magnesium + flavanoids + hue + proline,158,3,QDA,3
+4,magnesium + flavanoids + hue + proline,159,3,QDA,3
+4,magnesium + flavanoids + hue + proline,160,3,QDA,3
+4,magnesium + flavanoids + hue + proline,161,3,QDA,3
+4,magnesium + flavanoids + hue + proline,162,3,QDA,3
+4,magnesium + flavanoids + hue + proline,163,3,QDA,3
+4,magnesium + flavanoids + hue + proline,164,3,QDA,3
+4,magnesium + flavanoids + hue + proline,165,3,QDA,3
+4,magnesium + flavanoids + hue + proline,166,3,QDA,3
+4,magnesium + flavanoids + hue + proline,167,3,QDA,3
+4,magnesium + flavanoids + hue + proline,168,3,QDA,3
+4,magnesium + flavanoids + hue + proline,169,3,QDA,3
+4,magnesium + flavanoids + hue + proline,170,3,QDA,3
+4,magnesium + flavanoids + hue + proline,171,3,QDA,3
+4,magnesium + flavanoids + hue + proline,172,3,QDA,3
+4,magnesium + flavanoids + hue + proline,173,3,QDA,3
+4,magnesium + flavanoids + hue + proline,174,3,QDA,3
+4,magnesium + flavanoids + hue + proline,175,3,QDA,3
+4,magnesium + flavanoids + hue + proline,176,3,QDA,3
+4,magnesium + flavanoids + hue + proline,177,3,QDA,3
+4,magnesium + flavanoids + hue + proline,178,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,1,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,2,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,3,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,4,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,5,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,6,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,7,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,8,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,9,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,10,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,11,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,12,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,13,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,14,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,15,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,16,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,17,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,18,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,19,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,20,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,21,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,22,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,23,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,24,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,25,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,26,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,27,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,28,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,29,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,30,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,31,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,32,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,33,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,34,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,35,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,36,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,37,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,38,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,39,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,40,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,41,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,42,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,43,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,44,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,45,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,46,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,47,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,48,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,49,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,50,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,51,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,52,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,53,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,54,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,55,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,56,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,57,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,58,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,59,1,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,60,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,61,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,62,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,63,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,64,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,65,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,66,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,67,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,68,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,69,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,70,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,71,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,72,2,QDA,1
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,73,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,74,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,75,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,76,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,77,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,78,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,79,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,80,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,81,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,82,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,83,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,84,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,85,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,86,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,87,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,88,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,89,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,90,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,91,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,92,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,93,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,94,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,95,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,96,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,97,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,98,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,99,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,100,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,101,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,102,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,103,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,104,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,105,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,106,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,107,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,108,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,109,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,110,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,111,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,112,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,113,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,114,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,115,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,116,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,117,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,118,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,119,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,120,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,121,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,122,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,123,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,124,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,125,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,126,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,127,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,128,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,129,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,130,2,QDA,2
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,131,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,132,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,133,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,134,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,135,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,136,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,137,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,138,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,139,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,140,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,141,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,142,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,143,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,144,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,145,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,146,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,147,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,148,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,149,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,150,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,151,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,152,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,153,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,154,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,155,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,156,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,157,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,158,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,159,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,160,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,161,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,162,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,163,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,164,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,165,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,166,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,167,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,168,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,169,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,170,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,171,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,172,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,173,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,174,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,175,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,176,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,177,3,QDA,3
+5,alcohol + ash + alcalinity_of_ash + flavanoids + hue,178,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,1,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,2,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,3,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,4,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,5,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,6,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,7,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,8,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,9,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,10,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,11,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,12,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,13,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,14,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,15,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,16,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,17,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,18,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,19,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,20,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,21,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,22,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,23,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,24,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,25,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,26,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,27,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,28,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,29,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,30,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,31,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,32,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,33,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,34,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,35,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,36,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,37,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,38,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,39,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,40,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,41,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,42,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,43,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,44,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,45,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,46,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,47,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,48,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,49,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,50,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,51,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,52,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,53,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,54,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,55,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,56,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,57,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,58,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,59,1,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,60,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,61,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,62,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,63,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,64,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,65,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,66,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,67,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,68,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,69,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,70,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,71,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,72,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,73,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,74,2,QDA,1
+5,alcohol + ash + flavanoids + hue + proline,75,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,76,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,77,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,78,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,79,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,80,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,81,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,82,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,83,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,84,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,85,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,86,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,87,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,88,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,89,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,90,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,91,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,92,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,93,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,94,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,95,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,96,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,97,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,98,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,99,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,100,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,101,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,102,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,103,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,104,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,105,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,106,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,107,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,108,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,109,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,110,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,111,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,112,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,113,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,114,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,115,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,116,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,117,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,118,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,119,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,120,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,121,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,122,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,123,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,124,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,125,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,126,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,127,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,128,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,129,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,130,2,QDA,2
+5,alcohol + ash + flavanoids + hue + proline,131,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,132,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,133,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,134,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,135,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,136,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,137,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,138,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,139,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,140,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,141,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,142,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,143,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,144,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,145,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,146,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,147,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,148,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,149,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,150,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,151,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,152,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,153,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,154,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,155,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,156,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,157,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,158,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,159,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,160,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,161,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,162,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,163,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,164,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,165,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,166,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,167,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,168,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,169,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,170,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,171,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,172,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,173,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,174,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,175,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,176,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,177,3,QDA,3
+5,alcohol + ash + flavanoids + hue + proline,178,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,1,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,2,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,3,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,4,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,5,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,6,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,7,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,8,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,9,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,10,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,11,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,12,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,13,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,14,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,15,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,16,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,17,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,18,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,19,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,20,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,21,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,22,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,23,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,24,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,25,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,26,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,27,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,28,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,29,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,30,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,31,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,32,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,33,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,34,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,35,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,36,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,37,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,38,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,39,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,40,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,41,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,42,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,43,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,44,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,45,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,46,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,47,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,48,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,49,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,50,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,51,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,52,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,53,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,54,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,55,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,56,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,57,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,58,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,59,1,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,60,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,61,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,62,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,63,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,64,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,65,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,66,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,67,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,68,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,69,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,70,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,71,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,72,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,73,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,74,2,QDA,1
+5,alcohol + magnesium + flavanoids + hue + proline,75,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,76,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,77,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,78,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,79,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,80,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,81,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,82,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,83,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,84,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,85,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,86,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,87,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,88,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,89,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,90,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,91,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,92,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,93,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,94,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,95,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,96,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,97,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,98,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,99,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,100,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,101,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,102,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,103,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,104,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,105,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,106,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,107,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,108,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,109,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,110,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,111,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,112,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,113,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,114,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,115,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,116,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,117,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,118,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,119,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,120,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,121,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,122,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,123,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,124,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,125,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,126,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,127,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,128,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,129,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,130,2,QDA,2
+5,alcohol + magnesium + flavanoids + hue + proline,131,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,132,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,133,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,134,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,135,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,136,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,137,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,138,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,139,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,140,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,141,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,142,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,143,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,144,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,145,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,146,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,147,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,148,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,149,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,150,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,151,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,152,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,153,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,154,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,155,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,156,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,157,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,158,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,159,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,160,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,161,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,162,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,163,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,164,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,165,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,166,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,167,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,168,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,169,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,170,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,171,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,172,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,173,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,174,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,175,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,176,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,177,3,QDA,3
+5,alcohol + magnesium + flavanoids + hue + proline,178,3,QDA,3

@@ -14,10 +14,9 @@ Sử dụng [UCI Wine](https://doi.org/10.24432/C5PC7J) với 178 quan sát và 
 
 1. **Kiểm tra dữ liệu.** Theo [đặc tả](../data/README.md), kiểm tra thứ tự biến, nhãn, trùng lặp và cột ID. Vẽ phân phối, tương quan và ngoại lệ theo lớp. Đánh giá mức độ phù hợp với phân phối chuẩn đa biến bằng đồ thị Q–Q của khoảng cách Mahalanobis bình phương, kiểm tra độ ổn định của hiệp phương sai.
 2. **Phân biệt.** Kiểm định Box's M trên tập huấn luyện ở mức 5%. Nếu p ≤ 0,05, bác bỏ giả thuyết đồng nhất hiệp phương sai và chọn QDA. Nếu p > 0,05, chưa đủ cơ sở bác bỏ giả thuyết này, chọn LDA và minh họa bằng Fisher. PCA chỉ dùng để mô tả.
-3. **Đối chứng.** So sánh dự đoán lớp phổ biến nhất, mô hình do Box's M chọn và logistic đa thức trên cùng lượt chia. Triển khai LDA/QDA bằng NumPy và đối chiếu với scikit-learn khi dùng cùng quy ước hiệp phương sai và tiên nghiệm.
-   - Mỗi lượt giữ lại một quan sát để kiểm tra, dùng 177 quan sát còn lại để xác định lớp phổ biến nhất, kiểm định Box’s M và ước lượng các mô hình. Chuẩn hóa các biến của hồi quy logistic theo tập huấn luyện.
-4. **Thí nghiệm chính.** So sánh phương án đủ 13 biến với phương án chọn 5 biến bằng tỷ số biến động giữa nhóm trên biến động nội nhóm. Kiểm định lại trên từng tập biến sau khi chọn biến. Cả hai dùng tiên nghiệm đều. Xếp hạng lại trên từng tập huấn luyện. Báo cáo thêm tần suất chọn và số quan sát đổi từ đúng sang sai theo lớp.
-5. **Số biến.** So sánh tỷ lệ sai của từng phương án rút gọn trên cùng các quan sát. Kiểm tra mục tiêu đạt độ chính xác 95% với tối đa 5 chỉ tiêu.
+3. **Đối chứng.** Ước lượng riêng LDA và QDA trên cùng 177 quan sát của mỗi lượt, dùng lớp phổ biến nhất làm mốc. QDA dùng hiệp phương sai mẫu của từng lớp, LDA dùng hiệp phương sai gộp. Đối chiếu điểm phân biệt với logarit mật độ chuẩn đa biến khi dùng cùng hiệp phương sai và tiên nghiệm.
+4. **Khảo sát tổ hợp.** Xét 2.379 tổ hợp từ một đến năm biến. Dùng phương pháp Lachenbruch cho từng tổ hợp cố định. Tính lại Box’s M trên từng tập huấn luyện. Đếm số tổ hợp đạt 95% và giữ mọi tổ hợp đồng hạng theo số lỗi thấp nhất ở từng mức. So sánh với đủ 13 biến. Sai số nhỏ nhất sau khi khảo sát có thể thấp hơn sai số khi áp dụng trên mẫu mới.
+5. **Phân tích bổ sung.** Trên từng tập huấn luyện, thêm biến cho tỷ số Fisher cực đại lớn nhất theo hướng phân biệt thứ nhất. Mỗi trung bình lớp có trọng số bằng nhau khi lập ma trận giữa các lớp. Chia mẫu thành bốn phần không giao nhau để mô tả tần suất chọn biến. So sánh tỷ lệ sai của từng phương án rút gọn trên cùng các quan sát. Kiểm tra mục tiêu đạt độ chính xác 95% với tối đa 5 chỉ tiêu. Báo cáo riêng kết quả khi cố định số biến từ 1 đến 5 và khi chọn số biến trên tập huấn luyện. Trong phương án sau, áp dụng lại phương pháp Lachenbruch trên 177 quan sát huấn luyện. Chọn số biến nhỏ nhất đạt 95% trên tập này. Nếu không có, chọn phương án ít lỗi nhất, ưu tiên ít biến hơn khi hòa. Chọn biến từng bước và kiểm định Box’s M lại khi bỏ từng quan sát.
 6. **Quyết định Bayes.** Đặt C[i,j] là chi phí khi nhãn thật i bị dự đoán thành j. Chọn j tối thiểu hóa tổng P(i|x) × C[i,j] theo i. Kiểm tra chi phí đồng đều cho cùng quyết định với xác suất lớn nhất. Ghi rõ mọi ma trận giả lập.
 
 ## 4. Đánh giá và diễn giải
@@ -25,7 +24,7 @@ Sử dụng [UCI Wine](https://doi.org/10.24432/C5PC7J) với 178 quan sát và 
 - Theo phương pháp Lachenbruch, mỗi quan sát được dự đoán một lần khi không thuộc tập huấn luyện. Mỗi hàng của ma trận nhầm lẫn là một lớp thực tế, mỗi cột là một lớp dự đoán.
 - Tỷ lệ phân loại sai là tổng số lỗi chia cho cỡ mẫu. Độ chính xác bằng một trừ tỷ lệ sai. Tỷ lệ sai theo lớp được tính trên số quan sát thực tế của lớp tương ứng.
 - Chi phí kỳ vọng của việc phân loại sai (ECM) được ước lượng từ xác suất tiên nghiệm, chi phí từng loại sai và các tỷ lệ theo hàng. M3 giả định ba lớp có xác suất tiên nghiệm bằng nhau, chi phí đúng bằng 0 và chi phí sai bằng 1. Đây là đơn vị quy ước.
-- Tách APER và LOOCV để đối chiếu chương 11. Không dùng APER chọn mô hình. Vì giả thuyết 5 biến đã hình thành sau khi xem dữ liệu, mọi kết luận vẫn là kiểm chứng nội bộ. Cần một mẫu độc lập để kiểm chứng kết quả.
+- Báo cáo riêng APER và sai số theo phương pháp Lachenbruch. Không dùng APER chọn mô hình. Vì giả thuyết 5 biến đã hình thành sau khi xem dữ liệu, mọi kết luận vẫn là kiểm chứng nội bộ. Cần một mẫu độc lập để kiểm chứng kết quả.
 
 ## 5. Bố cục báo cáo cuối
 

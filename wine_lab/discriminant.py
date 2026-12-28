@@ -51,18 +51,22 @@ def box_m(x, y, alpha=0.05):
     return BoxResult(m, statistic, df, prob, alpha, reject, "QDA" if reject else "LDA")
 
 
+def fisher_matrices(x, y):
+    """Johnson & Wichern (11-60) and (11-61), equal weight per class mean."""
+    groups = [x[y == k] for k in np.unique(y)]
+    means = np.stack([g.mean(axis=0) for g in groups])
+    centered = means - means.mean(axis=0)
+    residuals = np.vstack([g - m for g, m in zip(groups, means)])
+    return centered.T @ centered, residuals.T @ residuals
+
+
 def projections(x, y, *, fisher=True):
     """Full-sample visualization only. Whiten W before solving B v = lambda W v."""
     z = standardized(x)
     _, s, vt = np.linalg.svd(z, full_matrices=False)
     if not fisher:
         return z @ vt[:2].T, s[:2]**2 / (s @ s), None, None
-    w = np.zeros((z.shape[1], z.shape[1]))
-    b = np.zeros_like(w)
-    for g in groups(z, y):
-        m = g.mean(axis=0)
-        w += (g - m).T @ (g - m)
-        b += len(g) * np.outer(m, m)
+    b, w = fisher_matrices(z, y)
     lower = np.linalg.cholesky(w)
     left = np.linalg.solve(lower, b)
     sym = np.linalg.solve(lower, left.T).T
@@ -73,20 +77,20 @@ def projections(x, y, *, fisher=True):
 
 
 def scores(train, labels, test, method):
-    """Equal priors and maximum-likelihood covariances. Scores are defined up to a shared term for each row."""
+    """Equal priors and sample covariances (11-47, 11-50, 11-51). Scores are defined up to a shared term for each row."""
     parts = groups(train, labels)
     centered = [g - g.mean(axis=0) for g in parts]
     scatter = [d.T @ d for d in centered]
     means = np.array([g.mean(axis=0) for g in parts])
     if method == "LDA":
-        pooled = sum(scatter) / len(train)
+        pooled = sum(scatter) / (len(train) - len(parts))
         weights = np.linalg.solve(pooled, means.T)
         return test @ weights - 0.5 * (means * weights.T).sum(axis=1)
     if method != "QDA":
         raise ValueError("Expected LDA or QDA")
     values = []
     for g, m, ss in zip(parts, means, scatter):
-        lower = np.linalg.cholesky(ss / len(g))
+        lower = np.linalg.cholesky(ss / (len(g) - 1))
         u = np.linalg.solve(lower, (test - m).T)
         values.append(-np.log(np.diag(lower)).sum() - .5 * (u**2).sum(axis=0))
     return np.column_stack(values)
@@ -148,8 +152,8 @@ def projection_plot(x, y):
 
 def main():
     x, y = sample()
-    out = ROOT / "reports"
-    out.mkdir(exist_ok=True)
+    out = ROOT / "reports/02_discriminant_analysis"
+    out.mkdir(parents=True, exist_ok=True)
     result = box_m(x, y)
     print(result)
     pd.DataFrame([result._asdict()]).to_csv(out / "box_m.csv", index=False)
@@ -158,7 +162,7 @@ def main():
     (out / "mahalanobis.png").write_bytes(png_bytes(fig))
     (out / "projection.png").write_bytes(png_bytes(projection_plot(x, y)))
     rows = evaluate(x, y)
-    rows.to_csv(out / "discriminant_predictions.csv", index=False)
+    rows.to_csv(out / "predictions.csv", index=False)
     print(diag)
     print(rows.method_loo.value_counts())
     for col in ("fit", "loo"):
