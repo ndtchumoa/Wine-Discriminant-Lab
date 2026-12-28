@@ -68,7 +68,31 @@ def summarize(frame):
     return audit, table, flags
 
 
-CLASS_COLORS = ("#90364a", "#137575", "#ba642e")
+# Shared palette for all notebook and report figures.
+MIDNIGHT, FOREST, PIGMENT, MANTIS, EMERALD = (
+    "#073B3A", "#0B6E4F", "#08A045", "#6BBF59", "#21D375"
+)
+CLASS_COLORS = (MIDNIGHT, PIGMENT, MANTIS)
+CLASS_MARKERS = ("o", "^", "s")
+HIST_FILL, DENSITY, MEDIAN = (EMERALD, FOREST, MIDNIGHT)
+
+
+def confusion_palette():
+    from matplotlib.colors import LinearSegmentedColormap
+    return LinearSegmentedColormap.from_list(
+        "wine_green", ["white", MANTIS, PIGMENT, FOREST, MIDNIGHT]
+    )
+
+
+def correlation_palette():
+    from matplotlib.colors import LinearSegmentedColormap
+    return LinearSegmentedColormap.from_list(
+        "wine_correlation", [(0, "#374151"), (.25, "#A9B3BD"), (.5, "white"),
+                             (.75, MANTIS), (.9, FOREST), (1, MIDNIGHT)],
+        N=257,
+    )
+
+
 SCATTER_STYLE = {"alpha": .75, "s": 20}
 PANEL_SIZE = (11, 3.5)
 
@@ -97,7 +121,7 @@ def cultivar_figure(frame):
                 medianprops=dict(color="#181818", linewidth=2, zorder=4),
             )
             jitter = np.random.default_rng(i).uniform(-.21, .21, len(y))
-            ax.scatter(i + jitter, y, color=color, s=15, alpha=.58,
+            ax.scatter(i + jitter, y, color=color, marker=CLASS_MARKERS[i-1], s=15, alpha=.7,
                        linewidths=0, zorder=3)
         ax.set_xlim(.5, 3.5)
         ax.spines[["top", "right"]].set_visible(False)

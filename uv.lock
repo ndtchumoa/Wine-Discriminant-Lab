@@ -1155,6 +1155,7 @@ dependencies = [
     { name = "pandas" },
     { name = "scikit-learn" },
     { name = "scipy" },
+    { name = "threadpoolctl" },
 ]
 
 [package.dev-dependencies]
@@ -1171,6 +1172,7 @@ requires-dist = [
     { name = "pandas", specifier = ">=2.2,<3" },
     { name = "scikit-learn", specifier = ">=1.10,<1.11" },
     { name = "scipy", specifier = ">=1.14,<2" },
+    { name = "threadpoolctl", specifier = ">=3.5,<4" },
 ]
 
 [package.metadata.requires-dev]

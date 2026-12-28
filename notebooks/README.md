@@ -2,7 +2,11 @@
 
 [01 · Phân tích khám phá dữ liệu rượu vang](01_data_exploration.ipynb) đọc trực tiếp [dữ liệu UCI Wine](../data/README.md). Có thể xem bảng và hình đã lưu trên GitHub hoặc chạy lại từ đầu.
 
-[02 · Phân tích phân biệt và phân loại giống nho](02_discriminant_analysis.ipynb) khảo sát giả định, chọn phương pháp bằng Box's M và ước lượng sai số phân loại. Hai notebook có thể chạy độc lập.
+[02 · Phân tích phân biệt và phân loại giống nho](02_discriminant_analysis.ipynb) khảo sát giả định, chọn phương pháp bằng Box's M và ước lượng sai số phân loại.
+
+[03 · So sánh mô hình phân loại](03_model_comparison.ipynb) so sánh ba phương án bằng phương pháp Lachenbruch trên cùng 178 quan sát.
+
+Cả ba notebook chạy độc lập từ dữ liệu gốc.
 
 ## Chuẩn bị môi trường
 
@@ -10,10 +14,19 @@ Chạy từ thư mục gốc của repo.
 
 ```powershell
 uv sync --locked --python 3.12
-uv run jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb
+uv run jupyter nbconvert --execute --to notebook --inplace notebooks/01_data_exploration.ipynb notebooks/02_discriminant_analysis.ipynb notebooks/03_model_comparison.ipynb
 ```
 
 Trong VS Code, chọn kernel Python trong `.venv` rồi chọn **Run All**.
+
+## Notebook 03 · So sánh mô hình
+
+1. Phương pháp đánh giá.
+2. Ma trận nhầm lẫn.
+3. Tỷ lệ phân loại sai và độ chính xác.
+4. Tỷ lệ phân loại sai theo lớp.
+5. Chi phí kỳ vọng của việc phân loại sai (ECM).
+6. Kết luận.
 
 ## Notebook 02 · Phân tích phân biệt
 

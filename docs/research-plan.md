@@ -15,15 +15,16 @@ Sử dụng [UCI Wine](https://doi.org/10.24432/C5PC7J) với 178 quan sát và 
 1. **Kiểm tra dữ liệu.** Theo [đặc tả](../data/README.md), kiểm tra thứ tự biến, nhãn, trùng lặp và cột ID. Vẽ phân phối, tương quan và ngoại lệ theo lớp. Đánh giá mức độ phù hợp với phân phối chuẩn đa biến bằng đồ thị Q–Q của khoảng cách Mahalanobis bình phương, kiểm tra độ ổn định của hiệp phương sai.
 2. **Phân biệt.** Kiểm định Box's M trên tập huấn luyện ở mức 5%. Nếu p ≤ 0,05, bác bỏ giả thuyết đồng nhất hiệp phương sai và chọn QDA. Nếu p > 0,05, chưa đủ cơ sở bác bỏ giả thuyết này, chọn LDA và minh họa bằng Fisher. PCA chỉ dùng để mô tả.
 3. **Đối chứng.** So sánh dự đoán lớp phổ biến nhất, mô hình do Box's M chọn và logistic đa thức trên cùng lượt chia. Triển khai LDA/QDA bằng NumPy và đối chiếu với scikit-learn khi dùng cùng quy ước hiệp phương sai và tiên nghiệm.
+   - Mỗi lượt giữ lại một quan sát để kiểm tra, dùng 177 quan sát còn lại để xác định lớp phổ biến nhất, kiểm định Box’s M và ước lượng các mô hình. Chuẩn hóa các biến của hồi quy logistic theo tập huấn luyện.
 4. **Thí nghiệm chính.** So sánh phương án đủ 13 biến với phương án chọn 5 biến bằng tỷ số biến động giữa nhóm trên biến động nội nhóm. Kiểm định lại trên từng tập biến sau khi chọn biến. Cả hai dùng tiên nghiệm đều. Xếp hạng lại trên từng tập huấn luyện. Báo cáo thêm tần suất chọn và số quan sát đổi từ đúng sang sai theo lớp.
-5. **Tối ưu số biến.** Trong vòng trong, thử k từ 1 đến 13. Chọn k nhỏ nhất có accuracy trung bình đạt 95%. Nếu không có, chọn accuracy cao nhất, ưu tiên ít biến khi hòa và ghi nhận không đạt. Báo cáo riêng phương án giới hạn k ≤ 5. Chỉ chạy tìm kiếm toàn bộ 8.191 tập con như nghiên cứu mở rộng trong vòng trong.
+5. **Số biến.** So sánh tỷ lệ sai của từng phương án rút gọn trên cùng các quan sát. Kiểm tra mục tiêu đạt độ chính xác 95% với tối đa 5 chỉ tiêu.
 6. **Quyết định Bayes.** Đặt C[i,j] là chi phí khi nhãn thật i bị dự đoán thành j. Chọn j tối thiểu hóa tổng P(i|x) × C[i,j] theo i. Kiểm tra chi phí đồng đều cho cùng quyết định với xác suất lớn nhất. Ghi rõ mọi ma trận giả lập.
 
 ## 4. Đánh giá và diễn giải
 
-- Dùng 5 phần phân tầng vòng ngoài, lặp 10 lần với seed 42–51. Vòng trong dùng 4 phần phân tầng cho chọn biến và siêu tham số. Lưu chỉ số chia để các mô hình dùng cùng tập kiểm tra.
-- Chỉ học chuẩn hóa, xử lý ngoại lệ, phép chiếu và thứ hạng biến từ phần huấn luyện tương ứng. Giữ tất cả quan sát trong tập kiểm tra. Mỗi lần lặp phải có đúng 178 dự đoán ngoài mẫu cho mỗi phương án.
-- Chỉ tiêu chính là accuracy trung bình qua 10 lần lặp. Kèm macro F1, recall từng lớp, log loss, ma trận nhầm lẫn, số biến và chênh lệch accuracy theo cặp. Báo cáo khoảng biến thiên giữa các lần lặp. Các dự đoán lặp lại trên cùng một quan sát có tương quan.
+- Theo phương pháp Lachenbruch, mỗi quan sát được dự đoán một lần khi không thuộc tập huấn luyện. Mỗi hàng của ma trận nhầm lẫn là một lớp thực tế, mỗi cột là một lớp dự đoán.
+- Tỷ lệ phân loại sai là tổng số lỗi chia cho cỡ mẫu. Độ chính xác bằng một trừ tỷ lệ sai. Tỷ lệ sai theo lớp được tính trên số quan sát thực tế của lớp tương ứng.
+- Chi phí kỳ vọng của việc phân loại sai (ECM) được ước lượng từ xác suất tiên nghiệm, chi phí từng loại sai và các tỷ lệ theo hàng. M3 giả định ba lớp có xác suất tiên nghiệm bằng nhau, chi phí đúng bằng 0 và chi phí sai bằng 1. Đây là đơn vị quy ước.
 - Tách APER và LOOCV để đối chiếu chương 11. Không dùng APER chọn mô hình. Vì giả thuyết 5 biến đã hình thành sau khi xem dữ liệu, mọi kết luận vẫn là kiểm chứng nội bộ. Cần một mẫu độc lập để kiểm chứng kết quả.
 
 ## 5. Bố cục báo cáo cuối

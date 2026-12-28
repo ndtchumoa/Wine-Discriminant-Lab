@@ -5,7 +5,7 @@ import pandas as pd
 from matplotlib.figure import Figure
 from scipy.stats import chi2
 
-from .audit import CLASS_COLORS, ROOT, load, png_bytes, predictors
+from .audit import CLASS_COLORS, CLASS_MARKERS, ROOT, load, png_bytes, predictors
 
 
 def sample():
@@ -120,7 +120,7 @@ def diagnostics(x, y):
         q = chi2.ppf((np.arange(len(g)) + .5) / len(g), g.shape[1])
         bound = max(q.max(), d2.max()) * 1.04
         ax.plot([0, bound], [0, bound], ls="--", lw=1, color="#606060")
-        ax.scatter(q, np.sort(d2), s=17, alpha=.8, color=color)
+        ax.scatter(q, np.sort(d2), s=17, alpha=.8, color=color, marker=CLASS_MARKERS[k-1])
         ax.set(title=f"Lớp {k} · n = {len(g)}", xlabel="Phân vị χ² (13 bậc tự do)")
         ax.spines[["right", "top"]].set_visible(False)
         records.append((k, len(g), np.linalg.matrix_rank(cov),
@@ -136,7 +136,7 @@ def projection_plot(x, y):
         panels.append((ld, "Fisher", "LD", roots / roots.sum()))
     fig = Figure(figsize=(5.5 * len(panels), 4.5), layout="constrained")
     for ax, (data, name, prefix, share) in zip(fig.subplots(1, len(panels), squeeze=False)[0], panels):
-        for k, color, marker in zip(np.unique(y), CLASS_COLORS, ["o", "^", "s"]):
+        for k, color, marker in zip(np.unique(y), CLASS_COLORS, CLASS_MARKERS):
             g = data[y == k]
             ax.scatter(*g.T, color=color, marker=marker, s=22, alpha=.75, label=f"Lớp {k}")
         ax.set(title=name, xlabel=f"{prefix}1 ({share[0]:.1%})",
